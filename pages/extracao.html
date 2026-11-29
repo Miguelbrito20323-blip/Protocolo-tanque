@@ -268,38 +268,35 @@
         }
 
         @media(max-width:860px) {
-            nav {
+            #mainNav {
                 position: fixed;
                 top: 72px;
                 left: 0;
                 right: 0;
-
-                /* MENU COM FUNDO TRANSPARENTE */
                 background: rgba(11, 24, 38, 0.35);
                 backdrop-filter: blur(8px);
                 -webkit-backdrop-filter: blur(8px);
-
                 max-height: 0;
                 overflow: hidden;
                 transition: max-height .3s ease;
                 border-bottom: 1px solid var(--line-dark);
             }
 
-            nav.open {
+            #mainNav.open {
                 max-height: 380px;
             }
 
-            nav ul {
+            #mainNav ul {
                 flex-direction: column;
                 gap: 0;
                 padding: 8px 32px 20px;
             }
 
-            nav ul li {
+            #mainNav ul li {
                 border-bottom: 1px solid var(--line-dark);
             }
 
-            nav a {
+            #mainNav a {
                 display: block;
                 padding: 14px 0;
             }
@@ -671,6 +668,107 @@
             margin: 0;
         }
 
+        @media (max-width: 640px) {
+
+            .nav-row {
+                height: 65px;
+            }
+
+            .nav-logo {
+                height: 50px;
+            }
+
+            /* Banner */
+            .img-extracao {
+                height: 350px;
+            }
+
+            .img-extracao::after {
+                opacity: 1;
+            }
+
+            .texto-img {
+                top: 50%;
+                left: 20px;
+                right: 20px;
+                transform: translateY(-50%);
+                opacity: 1;
+            }
+
+            .texto-img h1 {
+                font-size: clamp(30px, 8vw, 38px);
+            }
+
+            .texto-img span {
+                font-size: clamp(20px, 5vw, 25px);
+            }
+
+            /* Seções */
+            section {
+                padding: 45px 0;
+            }
+
+            .section-head {
+                margin-bottom: 25px;
+                padding-bottom: 15px;
+            }
+
+            .section-head h2 {
+                font-size: 30px;
+            }
+
+            .f {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+                padding: 25px 20px;
+            }
+
+            .navef {
+                flex-wrap: wrap;
+                gap: 12px 20px;
+            }
+
+            .ultimof {
+                line-height: 1.5;
+            }
+
+        }
+
+        @media (min-width: 641px) and (max-width: 860px) {
+
+            .chapter-card {
+                padding: 25px 20px;
+            }
+        }
+
+        /* Desktop */
+        @media (min-width: 861px) {
+
+            #mainNav {
+                position: static;
+                max-height: none;
+                overflow: visible;
+                background: transparent;
+                border: none;
+            }
+
+            #mainNav ul {
+                flex-direction: row;
+                gap: 28px;
+                padding: 0;
+            }
+
+            #mainNav a {
+                display: inline-block;
+                padding: 6px 10px;
+            }
+
+            .nav-toggle {
+                display: none;
+            }
+        }
+
         @media(max-width: 600px) {
             .opcoes-plataforma {
                 grid-template-columns: 1fr;
@@ -683,8 +781,8 @@
     <header>
         <div class="wrap nav-row">
             <div class="container">
-                <a href="./index (2).html"><img class="nav-logo" src="../imgs/logo.png" alt="PETROTANk"></a>
-                <a href="./index (2).html">
+                <a href="../index (2).html"><img class="nav-logo" src="../imgs/logo.png" alt="PETROTANk"></a>
+                <a href="../index (2).html">
                     <H3 class="petrosync">PETRO<span>SYNC</span></H3>
                 </a>
             </div>
@@ -887,10 +985,10 @@
         </div>
         <nav class="navef">
             <a href="../index (2).html">Início</a>
-            <a href="../pages/extracao.html">Extração</a>
-            <a href="../pages/armazenamento.html">Armazenamento</a>
-            <a href="../pages/transporte.html">Transporte</a>
-            <a href="../pages/sobre.html">Equipe</a>
+            <a href="extracao.html">Extração</a>
+            <a href="armazenamento.html">Armazenamento</a>
+            <a href="transporte.html">Transporte</a>
+            <a href="sobre.html">Equipe</a>
         </nav>
         <div class="ultimof">© 2026 – Trabalhando pela eficiência no setor de petróleo.</div>
     </footer>
@@ -905,11 +1003,18 @@
                     const open = mainNav.classList.toggle('open');
                     navToggle.setAttribute('aria-expanded', String(open));
                 });
-
-                mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-                    mainNav.classList.remove('open');
-                    navToggle.setAttribute('aria-expanded', 'false');
-                }));
+                mainNav.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mainNav.classList.remove('open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+                window.addEventListener('scroll', () => {
+                    if (mainNav.classList.contains('open')) {
+                        mainNav.classList.remove('open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    }
+                }, { passive: true });
             }
 
             const current = location.pathname.split('/').pop() || 'index.html';
