@@ -107,6 +107,215 @@
             font-size: 9px;
             letter-spacing: 1.2px;
         }
+
+        .monit-lateral {
+            margin-bottom: 15px;
+            color: var(--texto-suave);
+            font-size: 10px;
+            letter-spacing: 1.4px;
+        }
+
+        .link-nav, .link-nav-transporte {
+            display: block;
+            padding: 14px 12px;
+            margin-bottom: 8px;
+            border-radius: 7px;
+            color: var(--texto-suave);
+            text-decoration: none;
+            font-size: 12px;
+            transition: 0.2s;
+        }
+
+        .link-nav:hover,
+        .link-nav-transporte:hover,
+        .link-nav.ativo,
+        .link-nav-transporte.ativo {
+            background: #17334a;
+            color: var(--texto);
+        }
+
+        .link-nav.ativo, .link-nav-transporte.ativo {
+            border-left: 3px solid var(--laranja);
+        }
+
+        .embaixo-lateral {
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid var(--borda);
+            color: var(--verde);
+            font-size: 11px;
+        }
+
+        .embaixo-lateral small {
+            display: block;
+            margin-top: 11px;
+            color: var(--texto-suave);
+            font-size: 8px;
+        }
+
+        .indicador {
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            margin-right: 50px;
+            border-radius: 40px;
+            background: var(--verde);
+        }
+
+        main {
+            flex: 1;
+            min-width: 0;
+            padding: 0 34px;
+        }
+
+        header {
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            border-bottom: 1px solid var(--borda);
+            color: var(--texto-suave);
+            font-size: 11px;
+        }
+
+        header > div {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        header b {
+            color: var(--texto);
+            font-size: 13px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .indicador-aovivo {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            color: var(--verde);
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .indicador-dot {
+            width: 7px;
+            height: 7px;
+            display: inline-block;
+            border-radius: 50%;
+            background: var(--verde);
+            box-shadow: 0 0 9px #42bd9180;
+        }
+
+        .operador {
+            padding: 9px 12px;
+            background: var(--painel);
+            border: 1px solid var(--borda);
+            border-radius: 6px;
+            color: var(--texto);
+        }
+
+        .introducao {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 37px 0;
+        }
+
+        .introducao p {
+            margin-top: 9px;
+            color: var(--texto-suave);
+            font-size: 12px;
+        }
+
+        .conectado {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 14px;
+            border: 1px solid var(--borda);
+            border-radius: 6px;
+            color: var(--verde);
+            font-size: 10px;
+        }
+
+        .sistema, .sistema-transporte {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 23px;
+        }
+
+        .cabecalho h2, .cabecalho-secao h2 {
+            margin-top: 7px;
+            font-size: 20px;
+        }
+
+        .cabecalho p, .cabecalho-secao p {
+            margin-top: 7px;
+            color: var(--texto-suave);
+            font-size: 11px;
+        }
+
+        .status-operacional {
+            padding: 9px 12px;
+            border: 1px solid #42bd9140;
+            border-radius: 5px;
+            background: #42bd9140;
+            color: var(--verde);
+            font-size: 9px;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .medidores, .metricas {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        .medidores article, .metricas article {
+            min-width: 0;
+            padding: 19px;
+            background: var(--painel);
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+        }
+
+        .medidores label, .metricas label {
+            display: block;
+            margin-bottom: 13px;
+            color: var(--texto-suave);
+            font-size: 11px;
+        }
+
+        .medidores strong, .metricas strong {
+            display: block;
+            font-size: 24px;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .medidores strong small, .metricas strong small {
+            display: inline;
+            color: var(--texto-suave);
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .medidores article > small, .metricas article > small {
+            display: block;
+            margin-top: 12px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        
     </style>
 </head>
 <body>
