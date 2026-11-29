@@ -724,9 +724,6 @@
       transform: translateY(0);
     }
 
-    /* RESPONSIVIDADE DA PÁGINA INICIAL */
-
-    /* Celulares */
     @media (max-width: 640px) {
 
       .wrap {
@@ -1082,10 +1079,18 @@
           const open = mainNav.classList.toggle('open');
           navToggle.setAttribute('aria-expanded', String(open));
         });
-        mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-          mainNav.classList.remove('open');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }));
+        mainNav.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mainNav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        window.addEventListener('scroll', () => {
+          if (mainNav.classList.contains('open')) {
+            mainNav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        }, { passive: true });
       }
 
       const current = location.pathname.split('/').pop() || 'index.html';
