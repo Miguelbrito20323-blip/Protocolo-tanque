@@ -290,33 +290,35 @@
     }
 
     @media(max-width:860px) {
-      nav {
+      #mainNav {
         position: fixed;
-        top: 72px;
+        top: 65px;
         left: 0;
         right: 0;
-        background: var(--navy-900);
+        background: rgba(11, 24, 38, 0.35);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
         max-height: 0;
         overflow: hidden;
         transition: max-height .3s ease;
         border-bottom: 1px solid var(--line-dark);
       }
 
-      nav.open {
+      #mainNav.open {
         max-height: 380px;
       }
 
-      nav ul {
+      #mainNav ul {
         flex-direction: column;
         gap: 0;
         padding: 8px 32px 20px;
       }
 
-      nav ul li {
+      #mainNav ul li {
         border-bottom: 1px solid var(--line-dark);
       }
 
-      nav a {
+      #mainNav a {
         display: block;
         padding: 14px 0;
       }
@@ -1334,6 +1336,113 @@
     .page[hidden] {
       display: none;
     }
+
+    @media (max-width: 640px) {
+
+      .nav-row {
+        height: 65px;
+      }
+
+      .nav-logo {
+        height: 50px;
+      }
+
+      /* Banner */
+      .img-extracao {
+        height: 350px;
+      }
+
+      .img-extracao::after {
+        opacity: 1;
+      }
+
+      .texto-img {
+        top: 50%;
+        left: 20px;
+        right: 20px;
+        transform: translateY(-50%);
+        opacity: 1;
+      }
+
+      .texto-img h1 {
+        font-size: clamp(30px, 8vw, 38px);
+      }
+
+      .texto-img span {
+        font-size: clamp(20px, 5vw, 25px);
+      }
+
+      /* Seções */
+      section {
+        padding: 45px 0;
+      }
+
+      .section-head {
+        margin-bottom: 25px;
+        padding-bottom: 15px;
+      }
+
+      .section-head h2 {
+        font-size: 30px;
+      }
+
+      .f {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px 20px;
+      }
+
+      .navef {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+      }
+
+      .ultimof {
+        line-height: 1.5;
+      }
+
+    }
+
+    @media (min-width: 641px) and (max-width: 860px) {
+
+      .chapter-card {
+        padding: 25px 20px;
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 861px) {
+
+      #mainNav {
+        position: static;
+        max-height: none;
+        overflow: visible;
+        background: transparent;
+        border: none;
+      }
+
+      #mainNav ul {
+        flex-direction: row;
+        gap: 28px;
+        padding: 0;
+      }
+
+      #mainNav a {
+        display: inline-block;
+        padding: 6px 10px;
+      }
+
+      .nav-toggle {
+        display: none;
+      }
+    }
+
+    @media(max-width: 600px) {
+      .opcoes-plataforma {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 
@@ -1346,6 +1455,8 @@
           <H3 class="petrosync">PETRO<span>SYNC</span></H3>
         </a>
       </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu"
+        aria-expanded="false"><span></span><span></span><span></span></button>
       <nav id="mainNav" aria-label="Navegação principal">
         <ul>
           <li><a href="../index (2).html">Início</a></li>
@@ -1381,7 +1492,8 @@
                 stroke-width="1.6"></path>
             </svg>
             <h3>Recebimento</h3>
-            <p>O petróleo chega às instalações por meio de oleodutos ou navios-tanque, sendo direcionado aos sistemas responsáveis pelo armazenamento.</p>
+            <p>O petróleo chega às instalações por meio de oleodutos ou navios-tanque, sendo direcionado aos sistemas
+              responsáveis pelo armazenamento.</p>
           </div>
           <div class="safety-card"><svg class="icn" fill="none" viewbox="0 0 30 30">
               <path d="M15 3 L15 15 M15 15 L21 21" stroke="currentColor" stroke-linecap="round" stroke-width="1.6">
@@ -1389,21 +1501,24 @@
               <circle cx="15" cy="15" r="11" stroke="currentColor" stroke-width="1.5"></circle>
             </svg>
             <h3>Transferência</h3>
-            <p>Após o recebimento, o petróleo é conduzido por tubulações até os tanques adequados, considerando suas características e condições de armazenamento.</p>
+            <p>Após o recebimento, o petróleo é conduzido por tubulações até os tanques adequados, considerando suas
+              características e condições de armazenamento.</p>
           </div>
           <div class="safety-card"><svg class="icn" fill="none" viewbox="0 0 30 30">
               <path d="M15 4 L26 10 V18 C26 23 21 27 15 28 C9 27 4 23 4 18 V10 Z" stroke="currentColor"
                 stroke-width="1.5"></path>
             </svg>
             <h3>Armazenamento e controle</h3>
-            <p>O petróleo permanece nos tanques até ser necessário para distribuição. Durante esse período, são monitorados os níveis, a temperatura e as condições de segurança das estruturas.</p>
+            <p>O petróleo permanece nos tanques até ser necessário para distribuição. Durante esse período, são
+              monitorados os níveis, a temperatura e as condições de segurança das estruturas.</p>
           </div>
           <div class="safety-card"><svg class="icn" fill="none" viewbox="0 0 30 30">
               <path d="M15 4 C 10 10, 8 14, 8 18 A7 7 0 0 0 22 18 C 22 14, 20 10, 15 4 Z" stroke="currentColor"
                 stroke-width="1.5"></path>
             </svg>
             <h3>Preparação para distribuição</h3>
-            <p>Antes de seguir para o transporte, o petróleo passa por verificações e procedimentos de preparação, garantindo que esteja em condições adequadas para sua transferência ao destino.</p>
+            <p>Antes de seguir para o transporte, o petróleo passa por verificações e procedimentos de preparação,
+              garantindo que esteja em condições adequadas para sua transferência ao destino.</p>
           </div>
         </div>
     </section>
@@ -1486,13 +1601,22 @@
           const open = mainNav.classList.toggle('open');
           navToggle.setAttribute('aria-expanded', String(open));
         });
-        mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-          mainNav.classList.remove('open');
-          navToggle.setAttribute('aria-expanded', 'false');
-        }));
+        mainNav.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mainNav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+        window.addEventListener('scroll', () => {
+          if (mainNav.classList.contains('open')) {
+            mainNav.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          }
+        }, { passive: true });
       }
 
       const current = location.pathname.split('/').pop() || 'index.html';
+
       document.querySelectorAll('#mainNav a').forEach(link => {
         if (link.getAttribute('href') === current) link.classList.add('active');
       });
@@ -1506,22 +1630,9 @@
             }
           });
         }, { threshold: 0.15 });
+
         document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-        document.querySelectorAll('.risk-meter').forEach(meter => {
-          const segments = meter.querySelectorAll('i');
-          const observer = new IntersectionObserver(entries => {
-            entries.forEach(entry => {
-              if (entry.isIntersecting) {
-                segments.forEach((segment, index) => {
-                  setTimeout(() => segment.style.width = '100%', index * 120);
-                });
-                observer.disconnect();
-              }
-            });
-          }, { threshold: 0.5 });
-          observer.observe(meter);
-        });
       } else {
         document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
         document.querySelectorAll('.risk-meter i').forEach(el => el.style.width = '100%');

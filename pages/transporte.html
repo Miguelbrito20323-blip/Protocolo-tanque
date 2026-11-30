@@ -269,33 +269,35 @@
         }
 
         @media(max-width:860px) {
-            nav {
+            #mainNav {
                 position: fixed;
-                top: 72px;
+                top: 65px;
                 left: 0;
                 right: 0;
-                background: var(--navy-900);
+                background: rgba(11, 24, 38, 0.35);
+                backdrop-filter: blur(8px);
+                -webkit-backdrop-filter: blur(8px);
                 max-height: 0;
                 overflow: hidden;
                 transition: max-height .3s ease;
                 border-bottom: 1px solid var(--line-dark);
             }
 
-            nav.open {
+            #mainNav.open {
                 max-height: 380px;
             }
 
-            nav ul {
+            #mainNav ul {
                 flex-direction: column;
                 gap: 0;
                 padding: 8px 32px 20px;
             }
 
-            nav ul li {
+            #mainNav ul li {
                 border-bottom: 1px solid var(--line-dark);
             }
 
-            nav a {
+            #mainNav a {
                 display: block;
                 padding: 14px 0;
             }
@@ -877,62 +879,116 @@
             transform: translateY(0);
         }
 
-        /* Responsividade */
-        @media(max-width:960px) {
-            .overview-grid {
-                grid-template-columns: repeat(2, 1fr);
+        @media (max-width: 640px) {
+
+            .nav-row {
+                height: 65px;
             }
 
-            .modais-grid {
-                grid-template-columns: 1fr;
+            .nav-logo {
+                height: 50px;
             }
 
-            .licencas-grid {
-                grid-template-columns: 1fr;
+            /* Banner */
+            .img-extracao {
+                height: 350px;
             }
 
-            .tech-grid {
-                grid-template-columns: repeat(2, 1fr);
+            .img-extracao::after {
+                opacity: 1;
             }
 
-            .emcima-footer {
-                flex-direction: column;
+            .texto-img {
+                top: 50%;
+                left: 20px;
+                right: 20px;
+                transform: translateY(-50%);
+                opacity: 1;
             }
 
-            .colunas-footer {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 32px;
-            }
-        }
-
-        @media(max-width:600px) {
             .texto-img h1 {
-                font-size: 28px;
+                font-size: clamp(30px, 8vw, 38px);
             }
 
             .texto-img span {
-                font-size: 20px;
+                font-size: clamp(20px, 5vw, 25px);
             }
 
-            .overview-grid {
+            /* Seções */
+            section {
+                padding: 45px 0;
+            }
+
+            .section-head {
+                margin-bottom: 25px;
+                padding-bottom: 15px;
+            }
+
+            .section-head h2 {
+                font-size: 30px;
+            }
+
+            .f {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 20px;
+                padding: 25px 20px;
+            }
+
+            .navef {
+                flex-wrap: wrap;
+                gap: 12px 20px;
+            }
+
+            .ultimof {
+                line-height: 1.5;
+            }
+
+        }
+
+        @media (max-width: 640px) {
+            .modais-grid {
                 grid-template-columns: 1fr;
             }
+        }
 
-            .tech-grid {
+        @media (min-width: 641px) and (max-width: 860px) {
+
+            .chapter-card {
+                padding: 25px 20px;
+            }
+        }
+
+        /* Desktop */
+        @media (min-width: 861px) {
+
+            #mainNav {
+                position: static;
+                max-height: none;
+                overflow: visible;
+                background: transparent;
+                border: none;
+            }
+
+            #mainNav ul {
+                flex-direction: row;
+                gap: 28px;
+                padding: 0;
+            }
+
+            #mainNav a {
+                display: inline-block;
+                padding: 6px 10px;
+            }
+
+            .nav-toggle {
+                display: none;
+            }
+        }
+
+        @media(max-width: 600px) {
+            .opcoes-plataforma {
                 grid-template-columns: 1fr;
-            }
-
-            .colunas-footer {
-                grid-template-columns: 1fr;
-                gap: 24px;
-            }
-
-            .embaixo-footer {
-                gap: 16px;
-            }
-
-            .embaixo-footer span {
-                margin-left: 20px;
             }
         }
     </style>
@@ -955,7 +1011,7 @@
                     <li><a href="../index (2).html">Início</a></li>
                     <li><a href="extracao.html">Extração</a></li>
                     <li><a href="armazenamento.html">Armazenamento</a></li>
-                    <li><a href="transporte.html" class="active">Transporte</a></li>
+                    <li><a href="transporte.html">Transporte</a></li>
                     <li><a href="sobre.html">Equipe</a></li>
                 </ul>
             </nav>
@@ -1097,18 +1153,24 @@
                     const open = mainNav.classList.toggle('open');
                     navToggle.setAttribute('aria-expanded', String(open));
                 });
-                mainNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-                    mainNav.classList.remove('open');
-                    navToggle.setAttribute('aria-expanded', 'false');
-                }));
+                mainNav.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        mainNav.classList.remove('open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+                window.addEventListener('scroll', () => {
+                    if (mainNav.classList.contains('open')) {
+                        mainNav.classList.remove('open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    }
+                }, { passive: true });
             }
 
-            const current = location.pathname.split('/').pop() || 'transporte.html';
+            const current = location.pathname.split('/').pop() || 'index.html';
+
             document.querySelectorAll('#mainNav a').forEach(link => {
-                const href = link.getAttribute('href');
-                if (href === current || (current.includes('transporte') && href.includes('transporte'))) {
-                    link.classList.add('active');
-                }
+                if (link.getAttribute('href') === current) link.classList.add('active');
             });
 
             if ('IntersectionObserver' in window) {
@@ -1122,8 +1184,10 @@
                 }, { threshold: 0.15 });
 
                 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
             } else {
                 document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+                document.querySelectorAll('.risk-meter i').forEach(el => el.style.width = '100%');
             }
         });
     </script>
