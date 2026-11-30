@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login-PetroSync</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Public Sans', Arial, sans-serif;
+        }
+
+        body {
+            background: #0E2646;
+            min-height: 100vh;
+        }
+
+        .login-container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            background:
+                linear-gradient(rgba(11, 24, 38, 0.88), rgba(11, 24, 38, 0.94)),
+                url("../imgs/plataforma.jpg") center/cover no-repeat;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 430px;
+            padding: 45px 40px;
+            background: #122942;
+            border: 1px solid #38536B;
+            border-radius: 12px;
+            box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 35px;
+        }
+
+        .logo img {
+            width: 65px;
+        }
+
+        .logo h2 {
+            color: white;
+            font-size: 22px;
+        }
+
+        .logo span {
+            color: #EBA152;
+        }
+
+        .login-text {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .login-text h1 {
+            color: white;
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .login-text p {
+            color: #A8BECF;
+            font-size: 13px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 22px;
+        }
+
+        .input-group label {
+            color: #EDEEEA;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 14px;
+            background: #0B1826;
+            border: 1px solid #38536B;
+            border-radius: 6px;
+            color: white;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .input-group input:focus {
+            border-color: #EBA152;
+            box-shadow: 0 0 0 2px rgba(235, 161, 82, 0.12);
+        }
+
+        .input-group input::placeholder {
+            color: #8498AA;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 10px;
+            background: #EBA152;
+            color: #0B1826;
+            border: none;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #D68B3B;
+            transform: translateY(-2px);
+        }
+
+        .voltar {
+            display: block;
+            text-align: center;
+            margin-top: 25px;
+            color: #A8BECF;
+            font-size: 13px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .voltar:hover {
+            color: #EBA152;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 35px 25px;
+            }
+
+            .login-text h1 {
+                font-size: 26px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <div class="logo">
+                <img src="../imgs/logo.png" alt="Logo PetroSync">
+
+                <h2>PETRO<span>SYNC</span></h2>
+            </div>
+
+            <div class="login-text">
+                <h1>Acesso ao Sistema</h1>
+
+                <p>
+                    Entre para acessar a plataforma operacional.
+                </p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <button type="submit">
+                    ENTRAR NO SISTEMA
+                </button>
+
+            </form>
+
+            <a href="../index (2).html" class="voltar">
+                ← Voltar para o início
+            </a>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const email = document.getElementById("email").value.trim();
+            const senha = document.getElementById("senha").value.trim();
+
+            if (email && senha) {
+                window.location.href = "./sistema.html";
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
+
