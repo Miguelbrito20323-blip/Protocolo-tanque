@@ -781,6 +781,414 @@
             font-weight: 700;
         }
 
+        .rotulo-mapa {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            padding: 7px 9px;
+            border: 1px solid var(--borda);
+            border-radius: 4px;
+            background: #081421dd;
+            color: var(--texto-suave);
+            font-size: 8px;
+        }
+
+        .rodape-mapa {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 13px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .rodape-mapa b {
+            color: var(--texto);
+        }
+
+        .lista-frota {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .linha-frota {
+            display: grid;
+            grid-template-columns: 30px minmax(0, 1fr) auto 30px;
+            align-items: center;
+            gap: 9px;
+            padding: 12px 8px;
+            border: 1px solid transparent;
+            border-bottom-color: var(--borda);
+            border-radius: 5px;
+            transition: 0.2;
+        }
+
+        .linha-frota.selecionado {
+            border-color: var(--azul);
+            background: #4b9bd310;
+        }
+
+        .icone-caminhao {
+            color: var(--azul);
+            font-size: 19px;
+        }
+
+        .linha-frota div strong, .linha-frota div small {
+            display: block;
+        }
+
+        .linha-frota div strong {
+            font-size: 10px;
+        }
+
+        .linha-frota div small {
+            margin-top: 5px;
+            color: var(--texto-suave);
+            font-size: 8px;
+        }
+
+        .estado-veiculo {
+            color: var(--verde);
+            font-size: 9px;
+            font-style: normal;
+            white-space: nowrap;
+        }
+
+        .linha-frota button {
+            width: 28px;
+            height: 28px;
+            border: 1px solid var(--borda);
+            border-radius: 5px;
+            background: var(--painel-claro);
+            color: var(--texto);
+        }
+
+        .linha-frota button:hover {
+            border-color: var(--azul);
+            color: var(--azul);
+        }
+
+        .rodape-rota {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 17px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .rodape-rota b {
+            color: var(--verde);
+        }
+
+        .painel-emergencia {
+            border-color: #e36e7040;
+        }
+
+        .titulo-emergencia {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 23px;
+        }
+
+        .titulo-emergencia > b {
+            width: 35px;
+            height: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 7px;
+            background: #e36e7020;
+            color: var(--vermelho);
+            font-size: 20px;
+        }
+
+        .titulo-emergencia h3 {
+            font-size: 13px;
+        }
+
+        .titulo-emergencia p {
+            margin-top: 6px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .painel-emergencia label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--texto-suave);
+            font-size: 10px;
+        }
+
+        .painel-emergencia select {
+            width: 100%;
+            padding: 11px;
+            margin-bottom: 12px;
+            border: 1px solid var(--borda);
+            border-radius: 5px;
+            outline: none;
+            background: var(--painel-claro);
+            color: var(--texto);
+        }
+
+        .painel-emergencia button {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 9px;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            background: var(--vermelho);
+            color: white;
+            font-size: 10px;
+            font-weight: 700;
+            transition: 0.2s;
+        }
+
+        .painel-emergencia button:hover:not(:disabled) {
+            filter: brightness(1.12);
+        }
+
+        .painel-emergencia button:disabled {
+            cursor: not-allowed;
+            opacity: 0.4s;
+        }
+
+        .painel-emergencia button#botao-encerrar {
+            border-color: var(--borda);
+            background: var(--painel-claro);
+            color: var(--texto);
+        }
+
+        .painel-emergencia > small {
+            display: block;
+            margin-top: 8px;
+            color: var(--texto-suave);
+            font-size: 9px;
+            line-height: 1.6;
+        }
+
+        .notificacao {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            z-index: 10;
+            width: min(340px, calc(100%-30px));
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px;
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            background: var(--painel);
+            box-shadow: 0 10px 35px #00000050;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(12px);
+            transition: 0.25s;
+        }
+
+        .notificacao.mostrar {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .notificacao > b {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: #e99a4220;
+            color: var(--laranja);
+        }
+
+        .notificacao div {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .notificacao strong, .notificacao small {
+            display: block;
+        }
+
+        .notificacao strong {
+            font-size: 11px;
+        }
+
+        .norificacao small {
+            margin-top: 5px;
+            color: var(--texto-suave);
+            font-size: 9px;
+            line-height: 1.5;
+        }
+
+        .notificacao button {
+            border: 0;
+            background: transparent;
+            columns: var(--texto-suave);
+            font-size: 20px;
+        }
+
+        footer {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            padding: 23px 0;
+            margin-top: 10px;
+            border-top: 1px solid var(--borda);
+            color: var(--texto-suave);
+            font-size: 10px;
+        }
+
+        footer span {
+            text-align: right;
+        }
+
+        @media (max-width: 1100px) {
+            .barra-lateral {
+                width: 210px;
+                min-width: 210px;
+            }
+
+            main {
+                padding: 0 22px;
+            }
+
+            .medidores, .metricas {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .grade, .grade-inferior, .grade-transporte {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .app {
+                display: block;
+            }
+
+            .barra-lateral {
+                position: relative;
+                width: 100%;
+                min-width: 0;
+                height: auto;
+                padding: 16px 20px;
+            }
+
+            .empresa {
+                margin-bottom: 20px;
+            }
+
+            .monit-lateral {
+                margin-bottom: 7px;
+            }
+
+            .link-nav, .link-nav-transporte {
+                display: inline-block;
+                margin: 0 5px 0 0;
+                padding: 10px;
+            }
+
+            .embaixo-lateral {
+                margin-top: 15px;
+                padding-top: 12px;
+            }
+
+            main {
+                padding: 0 20px;
+            }
+        }
+
+        @media (max-width: 620px) {
+            main {
+                padding: 0 14px;
+            }
+
+            header {
+                align-items: flex-start;
+                flex-direction: column;
+                justify-content: center;
+                padding: 15px 0;
+            }
+
+            header > div {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .introducao, .cabecalho, .cabecalho-secao {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .introducao h1 {
+                font-size: 22px;
+            }
+
+            .medidores, .metricas {
+                grid-template-columns: 1fr 1fr;
+                gap: 9px;
+            }
+
+            .medidores article, .metricas article {
+                padding: 13px;
+            }
+
+            .medidores strong, .metricas strong {
+                font-size: 22px;
+            }
+
+            .painel, .painel-grafico, .painel-mapa, .painel-frota, .painel-emergencia {
+                padding: 14px;
+            }
+
+            .titulo-painel {
+                flex-direction: column;
+            }
+
+            .area-grafico {
+                height: 200px;
+            }
+
+            .mapa {
+                height: 250px;
+            }
+
+            .localizacao text {
+                font-size: 15px;
+            }
+
+            .rodape-mapa, .rodape-rota, footer {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            footer span {
+                text-align: left;
+            }
+
+            .informacao-inferior {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .medidores, .metricas {
+                grid-template-columns: 1fr;
+            }
+
+            .sinal {
+                grid-template-columns: 25px minmax(0, 1fr) 38px;
+                gap: 7px;
+            }
+        }
+
     </style>
 </head>
 <body>
