@@ -315,7 +315,289 @@
             font-size: 9px;
         }
 
-        
+        .grade, .grade-inferior, .grade-transporte {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 17px;
+            margin-bottom: 16px;
+        }
+
+        .painel,
+        .painel-grafico,
+        .painel-mapa,
+        .painel-frota,
+        .painel-emergencia {
+            min-width: 0;
+            padding: 22px;
+            background: var(--painel);
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+        }
+
+        .titulo-painel {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .titulo-painel h3 {
+            font-size: 13px;
+        }
+
+        .titulo-painel p {
+            margin-top: 7px;
+            color: var(--texto-suave);
+            font-size: 10px;
+            line-height: 1.5;
+        }
+
+        .titulo-painel > span {
+            color: var(--texto-suave);
+            font-size: 9px;
+            white-space: nowrap;
+        }
+
+        .area-grafico {
+            position: relative;
+            width: 100%;
+            height: 232px;
+        }
+
+        .area-grafico canvas {
+            width: 100% !important;
+            height: 100% !important;
+        }
+
+        .legenda {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 15px;
+            color: var(--texto-suave);
+            font-size: 10px;
+        }
+
+        .legenda i {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+
+        .azul {
+            background: var(--azul);
+        }
+
+        .laranja {
+            background: var(--laranja);
+        }
+
+        .ciano {
+            background: var(--ciano);
+        }
+
+        .rotulo-aovivo {
+            color: var(--verde);
+            font-size: 9px;
+            font-weight: 700;
+        }
+
+        .integridade {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 0 24px;
+        }
+
+        .circuito {
+            width: 105px;
+            height: 105px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            border: 8px solid var(--verde);
+            border-right-color: #42db9130;
+            border-radius: 50%;
+        }
+
+        .circuito b {
+            font-size: 25px;
+        }
+
+        .circuito small {
+            color: var(--texto-suave);
+            font-size: 11px;
+        }
+
+        .integridade > div:last-child b,
+        .integridade > div:last-child small,
+        .integridade > div:last-child em {
+            display: block;
+        }
+
+        .integridade > div:last-child b {
+            font-size: 11px;
+        }
+
+        .integridade > div:last-child small {
+            margin-top: 8px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .integridade em {
+            margin-top: 10px;
+            color: var(--verde);
+            font-size: 10px;
+            font-style: normal;
+        }
+
+        .painel h4 {
+            margin: 8px 0 17px;
+            color: var(--texto-suave);
+            font-size: 9px;
+            letter-spacing: 1px;
+        }
+
+        .linha-falha {
+            display: grid;
+            grid-template-columns: 1fr 25px;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 14px;
+            color: var(--texto-suave);
+            font-size: 10px;
+        }
+
+        .linha-falha b {
+            color: var(--texto);
+            text-align: right;
+        }
+
+        .linha-falha > i {
+            grid-column: 1 / -1;
+            height: 5px;
+            overflow: hidden;
+            border-radius: 5px;
+            background: #203b52;
+        }
+
+        .linha-falha u {
+            display: block;
+            height: 100%;
+            border-radius: 5px;
+            background: var(--azul);
+        }
+
+        .linha-falha u.ciano {
+            background: var(--ciano);
+        }
+
+        .linha-falha u.laranja {
+            background: var(--laranja);
+        }
+
+        .sinais {
+            display: flex;
+            flex-direction: column;
+            gap: 17px;
+        }
+
+        .sinal {
+            display: grid;
+            grid-template-columns: 28px minmax(0, 1fr) 42px;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .sinal > b {
+            width: 28px;
+            height: 28px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--painel-claro);
+            border-radius: 6px;
+            color: var(--ciano);
+            font-size: 17px;
+        }
+
+        .sinal div strong, .sinal div small {
+            display: block;
+        }
+
+        .sinal div strong {
+            font-size: 11px;
+        }
+
+        .sinal div small {
+            margin-top: 5px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .sinal > strong {
+            font-size: 11px;
+            text-align: right;
+        }
+
+        .sinal i {
+            grid-column: 2 / -1;
+            height: 5px;
+            overflow: hidden;
+            border-radius: 5px;
+            background: #203b52;
+        }
+
+        .sinal > i u {
+            display: block;
+            height: 100%;
+            border-radius: 5px;
+            background: var(--verde);
+        }
+
+        .ambiente-submarino {
+            position: relative;
+            height: 227px;
+            overflow: hidden;
+            border: 1px solid #28516b;
+            border-radius: 7px;
+            background: linear-gradient(180deg, #0b2940, #0a1e30 75%, #142b36);
+        }
+
+        .grade-submarina {
+            position: absolute;
+            inset: 0;
+            opacity: 0.25;
+            background-image: 
+                linear-gradient(#4b9bd340 1px, transparent 1px),
+                linear-gradient(90deg, #4b9bd340 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .plataforma {
+            position: absolute;
+            top: 20px;
+            left: 40%;
+            width: 75px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 5px solid var(--laranja);
+            color: var(--texto);
+            font-size: 8px;
+        }
+
+        .plataforma b {
+            position: absolute;
+            top: 50px;
+            width: 3px;
+            height: 90px;
+            background: var(--laranja);
+        }
     </style>
 </head>
 <body>
