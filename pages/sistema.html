@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,6 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-
         :root {
             --fundo: #e9eff4;
             --lateral: #05101A;
@@ -45,7 +45,8 @@
             font-size: 14px;
         }
 
-        button, select {
+        button,
+        select {
             font: inherit;
         }
 
@@ -103,7 +104,8 @@
             letter-spacing: 1.4px;
         }
 
-        .link-nav, .link-nav-transporte {
+        .link-nav,
+        .link-nav-transporte {
             display: block;
             padding: 14px 12px;
             margin-bottom: 8px;
@@ -122,7 +124,8 @@
             color: #ffffff;
         }
 
-        .link-nav.ativo, .link-nav-transporte.ativo {
+        .link-nav.ativo,
+        .link-nav-transporte.ativo {
             border-left: 3px solid var(--laranja);
         }
 
@@ -167,7 +170,7 @@
             font-size: 11px;
         }
 
-        header > div {
+        header>div {
             display: flex;
             align-items: center;
             gap: 20px;
@@ -221,12 +224,14 @@
             font-size: 10px;
         }
 
-        .sistema, .sistema-transporte {
+        .sistema,
+        .sistema-transporte {
             display: block;
             margin-bottom: 23px;
         }
 
-        .cabecalho, .cabecalho-secao {
+        .cabecalho,
+        .cabecalho-secao {
             display: flex;
             align-items: center;
             justify-content: space-between;
@@ -234,17 +239,20 @@
             margin-bottom: 23px;
         }
 
-        .cabecalho > div, .cabecalho-secao > div {
+        .cabecalho>div,
+        .cabecalho-secao>div {
             min-width: 0;
         }
 
-        .cabecalho h2, .cabecalho-secao h2 {
+        .cabecalho h2,
+        .cabecalho-secao h2 {
             margin-top: 7px;
             font-size: 20px;
             line-height: 1.3;
         }
 
-        .cabecalho p, .cabecalho-secao p {
+        .cabecalho p,
+        .cabecalho-secao p {
             margin-top: 7px;
             color: var(--texto-suave);
             font-size: 11px;
@@ -262,14 +270,16 @@
             white-space: nowrap;
         }
 
-        .medidores, .metricas {
+        .medidores,
+        .metricas {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 14px;
             margin-bottom: 18px;
         }
 
-        .medidores article, .metricas article {
+        .medidores article,
+        .metricas article {
             min-width: 0;
             padding: 19px;
             background: var(--painel);
@@ -277,35 +287,41 @@
             border-radius: 8px;
         }
 
-        .medidores label, .metricas label {
+        .medidores label,
+        .metricas label {
             display: block;
             margin-bottom: 13px;
             color: var(--texto-suave);
             font-size: 11px;
         }
 
-        .medidores strong, .metricas strong {
+        .medidores strong,
+        .metricas strong {
             display: block;
             font-size: 24px;
             font-weight: 700;
             font-variant-numeric: tabular-nums;
         }
 
-        .medidores strong small, .metricas strong small {
+        .medidores strong small,
+        .metricas strong small {
             display: inline;
             color: var(--texto-suave);
             font-size: 11px;
             font-weight: 500;
         }
 
-        .medidores article > small, .metricas article > small {
+        .medidores article>small,
+        .metricas article>small {
             display: block;
             margin-top: 12px;
             color: var(--texto-suave);
             font-size: 9px;
         }
 
-        .grade, .grade-inferior, .grade-transporte {
+        .grade,
+        .grade-inferior,
+        .grade-transporte {
             display: grid;
             grid-template-columns: 1.5fr 1fr;
             gap: 17px;
@@ -343,7 +359,7 @@
             line-height: 1.5;
         }
 
-        .titulo-painel > span {
+        .titulo-painel>span {
             color: var(--texto-suave);
             font-size: 9px;
             white-space: nowrap;
@@ -421,17 +437,17 @@
             font-size: 11px;
         }
 
-        .integridade > div:last-child b,
-        .integridade > div:last-child small,
-        .integridade > div:last-child em {
+        .integridade>div:last-child b,
+        .integridade>div:last-child small,
+        .integridade>div:last-child em {
             display: block;
         }
 
-        .integridade > div:last-child b {
+        .integridade>div:last-child b {
             font-size: 11px;
         }
 
-        .integridade > div:last-child small {
+        .integridade>div:last-child small {
             margin-top: 8px;
             color: var(--texto-suave);
             font-size: 9px;
@@ -466,7 +482,7 @@
             text-align: right;
         }
 
-        .linha-falha > i {
+        .linha-falha>i {
             grid-column: 1 / -1;
             height: 5px;
             overflow: hidden;
@@ -502,7 +518,7 @@
             gap: 10px;
         }
 
-        .sinal > b {
+        .sinal>b {
             width: 28px;
             height: 28px;
             display: flex;
@@ -514,7 +530,8 @@
             font-size: 17px;
         }
 
-        .sinal div strong, .sinal div small {
+        .sinal div strong,
+        .sinal div small {
             display: block;
         }
 
@@ -528,7 +545,7 @@
             font-size: 9px;
         }
 
-        .sinal > strong {
+        .sinal>strong {
             font-size: 11px;
             text-align: right;
         }
@@ -541,7 +558,7 @@
             background: #203b52;
         }
 
-        .sinal > i u {
+        .sinal>i u {
             display: block;
             height: 100%;
             border-radius: 5px;
@@ -561,13 +578,13 @@
             position: absolute;
             inset: 0;
             opacity: 0.25;
-            background-image: 
+            background-image:
                 linear-gradient(#4b9bd340 1px, transparent 1px),
                 linear-gradient(90deg, #4b9bd340 1px, transparent 1px);
             background-size: 30px 30px;
         }
 
-        
+
         .estrutura-submarina {
             position: absolute;
             top: 0;
@@ -585,7 +602,9 @@
         }
 
 
-        .sensor01, .sensor02, .sensor03 {
+        .sensor01,
+        .sensor02,
+        .sensor03 {
             position: absolute;
             padding: 5px 7px;
             border: 1px solid #47c5d280;
@@ -601,7 +620,7 @@
             left: 27%;
         }
 
-        .sensor02{
+        .sensor02 {
             top: 165px;
             left: 36%;
         }
@@ -622,7 +641,8 @@
             border-radius: 5px;
         }
 
-        .leitura small, .leitura strong {
+        .leitura small,
+        .leitura strong {
             display: block;
         }
 
@@ -646,6 +666,91 @@
             border-radius: 50% 50% 0 0;
             background: #183d43;
             opacity: 0.7;
+        }
+
+        .sistema-armazenamento {
+            display: block;
+            margin-bottom: 23px;
+        }
+
+        .grade-armazenamento {
+            display: grid;
+            grid-template-columns: 1.35fr 1fr;
+            gap: 17px;
+            margin-bottom: 16px;
+        }
+
+        .tanque-visual {
+            position: relative;
+            min-height: 290px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 22px;
+            padding: 16px;
+            overflow: hidden;
+            border: 1px solid #28516b;
+            border-radius: 7px;
+            background:
+                linear-gradient(#4b9bd318 1px, transparent 1px),
+                linear-gradient(90deg, #4b9bd318 1px, transparent 1px),
+                linear-gradient(180deg, #0b2940, #0a1e30);
+            background-size: 28px 28px, 28px 28px, auto;
+        }
+
+        .desenho-tanque {
+            width: min(58%, 230px);
+            height: 250px;
+            flex-shrink: 0;
+            z-index: 1;
+        }
+
+        .dados-tanque {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1;
+            min-width: 0;
+        }
+
+        .dado-tanque {
+            padding-left: 10px;
+            border-left: 2px solid var(--ciano);
+        }
+
+        .dado-tanque small,
+        .dado-tanque strong {
+            display: block;
+        }
+
+        .dado-tanque small {
+            color: #b5c8d5;
+            font-size: 8px;
+            letter-spacing: .5px;
+        }
+
+        .dado-tanque strong {
+            margin-top: 5px;
+            color: #edf4fa;
+            font-size: 11px;
+        }
+
+        .dado-tanque strong em {
+            color: #70d5ad;
+            font-style: normal;
+        }
+
+        .rodape-tanque {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            margin-top: 14px;
+            color: var(--texto-suave);
+            font-size: 9px;
+        }
+
+        .rodape-tanque b {
+            color: var(--verde);
         }
 
         .informacao-inferior {
@@ -695,7 +800,9 @@
             opacity: 0.5;
         }
 
-        .rota-1, .rota-2, .rota-3 {
+        .rota-1,
+        .rota-2,
+        .rota-3 {
             fill: none;
             stroke-width: 4;
             stroke-linecap: round;
@@ -714,7 +821,7 @@
             stroke: var(--ciano);
         }
 
-        .localizacao circle { 
+        .localizacao circle {
             fill: var(--laranja);
             stroke: #fff;
             stroke-width: 2;
@@ -726,7 +833,10 @@
             font-weight: 700;
         }
 
-        .caminhao-1, .caminhao-2, .caminhao-3, .caminhao-4 {
+        .caminhao-1,
+        .caminhao-2,
+        .caminhao-3,
+        .caminhao-4 {
             position: absolute;
             z-index: 2;
             width: 42px;
@@ -818,7 +928,8 @@
             font-size: 19px;
         }
 
-        .linha-frota div strong, .linha-frota div small {
+        .linha-frota div strong,
+        .linha-frota div small {
             display: block;
         }
 
@@ -877,7 +988,7 @@
             margin-bottom: 23px;
         }
 
-        .titulo-emergencia > b {
+        .titulo-emergencia>b {
             width: 35px;
             height: 35px;
             display: flex;
@@ -945,7 +1056,7 @@
             color: var(--texto);
         }
 
-        .painel-emergencia > small {
+        .painel-emergencia>small {
             display: block;
             margin-top: 8px;
             color: var(--texto-suave);
@@ -979,7 +1090,7 @@
             transform: translateY(0);
         }
 
-        .notificacao > b {
+        .notificacao>b {
             width: 28px;
             height: 28px;
             display: flex;
@@ -996,7 +1107,8 @@
             min-width: 0;
         }
 
-        .notificacao strong, .notificacao small {
+        .notificacao strong,
+        .notificacao small {
             display: block;
         }
 
@@ -1043,11 +1155,14 @@
                 padding: 0 22px;
             }
 
-            .medidores, .metricas {
+            .medidores,
+            .metricas {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
 
-            .grade, .grade-inferior, .grade-transporte {
+            .grade,
+            .grade-inferior,
+            .grade-transporte {
                 grid-template-columns: 1fr;
             }
         }
@@ -1057,36 +1172,46 @@
                 display: block;
             }
 
-            .barra-lateral {
-                position: relative;
-                width: 100%;
-                min-width: 0;
-                height: auto;
-                padding: 16px 20px;
+            .grade-armazenamento {
+                grid-template-columns: 1fr;
             }
 
-            .empresa {
-                margin-bottom: 20px;
+            .tanque-visual {
+                min-height: 280px;
             }
+        }
 
-            .monit-lateral {
-                margin-bottom: 7px;
-            }
+        .barra-lateral {
+            position: relative;
+            width: 100%;
+            min-width: 0;
+            height: auto;
+            padding: 16px 20px;
+        }
 
-            .link-nav, .link-nav-transporte {
-                display: inline-block;
-                margin: 0 5px 0 0;
-                padding: 10px;
-            }
+        .empresa {
+            margin-bottom: 20px;
+        }
 
-            .embaixo-lateral {
-                margin-top: 15px;
-                padding-top: 12px;
-            }
+        .monit-lateral {
+            margin-bottom: 7px;
+        }
 
-            main {
-                padding: 0 20px;
-            }
+        .link-nav,
+        .link-nav-transporte {
+            display: inline-block;
+            margin: 0 5px 0 0;
+            padding: 10px;
+        }
+
+        .embaixo-lateral {
+            margin-top: 15px;
+            padding-top: 12px;
+        }
+
+        main {
+            padding: 0 20px;
+        }
         }
 
         @media (max-width: 620px) {
@@ -1101,69 +1226,105 @@
                 padding: 15px 0;
             }
 
-            header > div {
+            header>div {
                 flex-wrap: wrap;
                 gap: 10px;
             }
 
-            .introducao, .cabecalho, .cabecalho-secao {
-                align-items: flex-start;
+            .tanque-visual {
                 flex-direction: column;
+                gap: 15px;
+                padding: 20px 10px;
             }
 
-            .introducao h1 {
-                font-size: 22px;
+            .desenho-tanque {
+                width: 180px;
+                height: 220px;
             }
 
-            .medidores, .metricas {
+            .dados-tanque {
+                width: 100%;
+                display: grid;
                 grid-template-columns: 1fr 1fr;
-                gap: 9px;
+                gap: 12px;
             }
 
-            .medidores article, .metricas article {
-                padding: 13px;
-            }
-
-            .medidores strong, .metricas strong {
-                font-size: 22px;
-            }
-
-            .painel, .painel-grafico, .painel-mapa, .painel-frota, .painel-emergencia {
-                padding: 14px;
-            }
-
-            .titulo-painel {
-                flex-direction: column;
-            }
-
-            .area-grafico {
-                height: 200px;
-            }
-
-            .mapa {
-                height: 250px;
-            }
-
-            .localizacao text {
-                font-size: 15px;
-            }
-
-            .rodape-mapa, .rodape-rota, footer {
-                align-items: flex-start;
-                flex-direction: column;
-            }
-
-            footer span {
-                text-align: left;
-            }
-
-            .informacao-inferior {
+            .rodape-tanque {
                 flex-direction: column;
             }
         }
 
+        .introducao,
+        .cabecalho,
+        .cabecalho-secao {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .introducao h1 {
+            font-size: 22px;
+        }
+
+        .medidores,
+        .metricas {
+            grid-template-columns: 1fr 1fr;
+            gap: 9px;
+        }
+
+        .medidores article,
+        .metricas article {
+            padding: 13px;
+        }
+
+        .medidores strong,
+        .metricas strong {
+            font-size: 22px;
+        }
+
+        .painel,
+        .painel-grafico,
+        .painel-mapa,
+        .painel-frota,
+        .painel-emergencia {
+            padding: 14px;
+        }
+
+        .titulo-painel {
+            flex-direction: column;
+        }
+
+        .area-grafico {
+            height: 200px;
+        }
+
+        .mapa {
+            height: 250px;
+        }
+
+        .localizacao text {
+            font-size: 15px;
+        }
+
+        .rodape-mapa,
+        .rodape-rota,
+        footer {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        footer span {
+            text-align: left;
+        }
+
+        .informacao-inferior {
+            flex-direction: column;
+        }
+        }
+
         @media (max-width: 380px) {
-            .medidores, .metricas {
+
+            .medidores,
+            .metricas {
                 grid-template-columns: 1fr;
             }
 
@@ -1172,48 +1333,48 @@
                 gap: 7px;
             }
         }
-
     </style>
 </head>
+
 <body>
-    
+
     <div class="app">
-            <aside class="barra-lateral">
+        <aside class="barra-lateral">
 
-                <div class="container">
-                    <a href="../index (2).html">
-                        <img class="nav-logo" src="../imgs/logo.png" alt="Logo PetroSync">
-                    </a>
-
-                    <a href="../index (2).html">
-                        <h3 class="petrosync">PETRO<span>SYNC</span></h3>
-                    </a>
-                </div>
-
-                <small class="monit-lateral">MONITORAMENTO</small>
-
-                <a class="link-nav" href="#subsea">
-                    ◈ &nbsp; Extração e armazenamento
+            <div class="container">
+                <a href="../index (2).html">
+                    <img class="nav-logo" src="../imgs/logo.png" alt="Logo PetroSync">
                 </a>
 
-                <a class="link-nav-transporte" href="#transporte">
-                    ⌁ &nbsp; Transporte
+                <a href="../index (2).html">
+                    <h3 class="petrosync">PETRO<span>SYNC</span></h3>
                 </a>
+            </div>
 
-                <div class="embaixo-lateral">
-                    <i class="indicador"></i>
-                    Sistema Conectado
+            <small class="monit-lateral">MONITORAMENTO</small>
 
-                    <small>Dados Simulados • Versão Demonstrativa</small>
-                </div>
-            </aside>
-            
+            <a class="link-nav" href="#subsea">
+                ◈ &nbsp; Extração e armazenamento
+            </a>
+
+            <a class="link-nav-transporte" href="#transporte">
+                ⌁ &nbsp; Transporte
+            </a>
+
+            <div class="embaixo-lateral">
+                <i class="indicador"></i>
+                Sistema Conectado
+
+                <small>Dados Simulados • Versão Demonstrativa</small>
+            </div>
+        </aside>
+
         <main>
             <header>
 
                 <span>Operações / Monitoramento</span>
 
-                <div >
+                <div>
 
                     <b id="clock">--;--;--</b>
 
@@ -1271,7 +1432,7 @@
                         <strong id="produndidade">
                             1.248 <small>m</small>
                         </strong>
-                            <small>Sensor de profundidade SUB-04</small>
+                        <small>Sensor de profundidade SUB-04</small>
                     </article>
 
                     <article>
@@ -1279,7 +1440,7 @@
                         <strong id="deslocamento">
                             2,4 <small>mm</small>
                         </strong>
-                            <small>Leitura relativa dos sensores</small>
+                        <small>Leitura relativa dos sensores</small>
                     </article>
 
                     <article>
@@ -1287,7 +1448,7 @@
                         <strong id="falhas">
                             03 <small>ocorrências</small>
                         </strong>
-                            <small>Oorrências simuladas no período</small>
+                        <small>Oorrências simuladas no período</small>
                     </article>
 
                 </div>
@@ -1459,36 +1620,32 @@
                         <div class="ambiente-submarino">
                             <div class="grade-submarina"></div>
 
-                            <svg
-                                class="estrutura-submarina"
-                                viewBox="0 0 600 270"
-                                preserveAspectRatio="xMidYMid meet"
+                            <svg class="estrutura-submarina" viewBox="0 0 600 270" preserveAspectRatio="xMidYMid meet"
                                 xmlns="http://www.w3.org/2000/svg">
 
                                 <defs>
                                     <linearGradient id="aco" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0%" stop-color="#a9bdc9"/>
-                                        <stop offset="50%" stop-color="#647f91"/>
-                                        <stop offset="100%" stop-color="#354f62"/>
+                                        <stop offset="0%" stop-color="#a9bdc9" />
+                                        <stop offset="50%" stop-color="#647f91" />
+                                        <stop offset="100%" stop-color="#354f62" />
                                     </linearGradient>
 
                                     <linearGradient id="plataformaTopo" x1="0" y1="0" x2="0" y2="1">
-                                        <stop offset="0%" stop-color="#e9a34e"/>
-                                        <stop offset="100%" stop-color="#a9672d"/>
+                                        <stop offset="0%" stop-color="#e9a34e" />
+                                        <stop offset="100%" stop-color="#a9672d" />
                                     </linearGradient>
                                 </defs>
 
                                 <defs>
                                     <linearGradient id="sedimento" x1="0" y1="0" x2="0" y2="1">
-                                        <stop offset="0%" stop-color="#71818a" stop-opacity="0.28"/>
-                                        <stop offset="100%" stop-color="#263d4b" stop-opacity="0.55"/>
+                                        <stop offset="0%" stop-color="#71818a" stop-opacity="0.28" />
+                                        <stop offset="100%" stop-color="#263d4b" stop-opacity="0.55" />
                                     </linearGradient>
                                 </defs>
 
                                 <g class="solo-marinho">
                                     <!-- Massa principal do sedimento -->
-                                    <path
-                                        d="M0 218
+                                    <path d="M0 218
                                         Q45 212 90 217
                                         T180 216
                                         Q230 221 280 216
@@ -1496,126 +1653,104 @@
                                         Q440 212 500 217
                                         T600 216
                                         L600 270
-                                        L0 270 Z"
-                                        fill="url(#sedimento)"/>
+                                        L0 270 Z" fill="url(#sedimento)" />
 
                                     <!-- Linha irregular da superfície do solo -->
-                                    <path
-                                        d="M0 218
+                                    <path d="M0 218
                                         Q45 212 90 217
                                         T180 216
                                         Q230 221 280 216
                                         T380 218
                                         Q440 212 500 217
-                                        T600 216"
-                                        fill="none"
-                                        stroke="#8fa5ad"
-                                        stroke-width="1.5"
-                                        opacity="0.65"/>
+                                        T600 216" fill="none" stroke="#8fa5ad" stroke-width="1.5" opacity="0.65" />
 
                                     <!-- Camadas internas do sedimento -->
                                     <g fill="none" stroke="#8fa5ad" stroke-width="1" opacity="0.18">
-                                        <path d="M0 237 Q100 229 200 237 T400 237 T600 234"/>
-                                        <path d="M0 253 Q100 247 200 253 T400 251 T600 254"/>
+                                        <path d="M0 237 Q100 229 200 237 T400 237 T600 234" />
+                                        <path d="M0 253 Q100 247 200 253 T400 251 T600 254" />
                                     </g>
 
                                     <!-- Pequenas partículas do solo -->
                                     <g fill="#b2bdba" opacity="0.35">
-                                        <circle cx="45" cy="230" r="1.5"/>
-                                        <circle cx="95" cy="246" r="1"/>
-                                        <circle cx="135" cy="225" r="1.3"/>
-                                        <circle cx="180" cy="250" r="1.5"/>
-                                        <circle cx="270" cy="235" r="1"/>
-                                        <circle cx="325" cy="257" r="1.4"/>
-                                        <circle cx="395" cy="230" r="1.2"/>
-                                        <circle cx="455" cy="247" r="1.5"/>
-                                        <circle cx="520" cy="230" r="1"/>
-                                        <circle cx="565" cy="252" r="1.3"/>
+                                        <circle cx="45" cy="230" r="1.5" />
+                                        <circle cx="95" cy="246" r="1" />
+                                        <circle cx="135" cy="225" r="1.3" />
+                                        <circle cx="180" cy="250" r="1.5" />
+                                        <circle cx="270" cy="235" r="1" />
+                                        <circle cx="325" cy="257" r="1.4" />
+                                        <circle cx="395" cy="230" r="1.2" />
+                                        <circle cx="455" cy="247" r="1.5" />
+                                        <circle cx="520" cy="230" r="1" />
+                                        <circle cx="565" cy="252" r="1.3" />
                                     </g>
 
                                 </g>
 
                                 <!-- Estrutura superior -->
                                 <g stroke="url(#aco)" stroke-width="5" fill="none">
-                                    <path d="M190 52 L410 52"/>
-                                    <path d="M205 52 L205 68 L395 68 L395 52"/>
-                                    <path d="M220 68 L220 83"/>
-                                    <path d="M380 68 L380 83"/>
+                                    <path d="M190 52 L410 52" />
+                                    <path d="M205 52 L205 68 L395 68 L395 52" />
+                                    <path d="M220 68 L220 83" />
+                                    <path d="M380 68 L380 83" />
                                 </g>
 
                                 <!-- Piso superior -->
-                                <path
-                                    d="M180 48 L420 48 L410 57 L190 57 Z"
-                                    fill="url(#plataformaTopo)"
-                                    stroke="#f4bd75"
-                                    stroke-width="1.5"/>
+                                <path d="M180 48 L420 48 L410 57 L190 57 Z" fill="url(#plataformaTopo)" stroke="#f4bd75"
+                                    stroke-width="1.5" />
 
                                 <!-- Equipamentos sobre a estrutura -->
                                 <g fill="#506e82" stroke="#a9bdc9" stroke-width="1.5">
-                                    <rect x="245" y="25" width="45" height="23" rx="2"/>
-                                    <rect x="305" y="30" width="35" height="18" rx="2"/>
-                                    <rect x="270" y="15" width="12" height="10"/>
+                                    <rect x="245" y="25" width="45" height="23" rx="2" />
+                                    <rect x="305" y="30" width="35" height="18" rx="2" />
+                                    <rect x="270" y="15" width="12" height="10" />
                                 </g>
 
                                 <!-- Quatro pernas de sustentação -->
                                 <g stroke="url(#aco)" stroke-width="7" fill="none">
-                                    <path d="M205 68 L170 205"/>
-                                    <path d="M245 68 L235 205"/>
-                                    <path d="M355 68 L365 205"/>
-                                    <path d="M395 68 L430 205"/>
+                                    <path d="M205 68 L170 205" />
+                                    <path d="M245 68 L235 205" />
+                                    <path d="M355 68 L365 205" />
+                                    <path d="M395 68 L430 205" />
                                 </g>
 
                                 <!-- Travessas horizontais -->
                                 <g stroke="#829cac" stroke-width="4" fill="none">
-                                    <path d="M185 125 L415 125"/>
-                                    <path d="M175 170 L425 170"/>
-                                    <path d="M170 205 L430 205"/>
+                                    <path d="M185 125 L415 125" />
+                                    <path d="M175 170 L425 170" />
+                                    <path d="M170 205 L430 205" />
                                 </g>
 
                                 <!-- Travamentos diagonais -->
                                 <g stroke="#718b9c" stroke-width="3" fill="none">
-                                    <path d="M205 68 L235 125 L170 170 L235 205"/>
-                                    <path d="M245 68 L185 125 L245 170 L235 205"/>
+                                    <path d="M205 68 L235 125 L170 170 L235 205" />
+                                    <path d="M245 68 L185 125 L245 170 L235 205" />
 
-                                    <path d="M395 68 L365 125 L430 170 L365 205"/>
-                                    <path d="M355 68 L415 125 L355 170 L365 205"/>
+                                    <path d="M395 68 L365 125 L430 170 L365 205" />
+                                    <path d="M355 68 L415 125 L355 170 L365 205" />
                                 </g>
 
                                 <!-- Reforços centrais -->
                                 <g stroke="#9aafbc" stroke-width="2" fill="none" opacity="0.8">
-                                    <path d="M235 125 L365 125"/>
-                                    <path d="M235 170 L365 170"/>
-                                    <path d="M245 68 L355 68"/>
+                                    <path d="M235 125 L365 125" />
+                                    <path d="M235 170 L365 170" />
+                                    <path d="M245 68 L355 68" />
                                 </g>
 
                                 <!-- Base de sustentação -->
-                                <path
-                                    d="M145 207 L455 207"
-                                    stroke="#c0d0d9"
-                                    stroke-width="5"
-                                    stroke-linecap="round"/>
+                                <path d="M145 207 L455 207" stroke="#c0d0d9" stroke-width="5" stroke-linecap="round" />
 
-                                <path
-                                    d="M155 213 L445 213"
-                                    stroke="#526e80"
-                                    stroke-width="3"
-                                    stroke-linecap="round"/>
+                                <path d="M155 213 L445 213" stroke="#526e80" stroke-width="3" stroke-linecap="round" />
 
                                 <!-- Pontos de fixação -->
                                 <g fill="#e99a42" stroke="#f5d5a8" stroke-width="1">
-                                    <circle cx="170" cy="205" r="5"/>
-                                    <circle cx="235" cy="205" r="5"/>
-                                    <circle cx="365" cy="205" r="5"/>
-                                    <circle cx="430" cy="205" r="5"/>
+                                    <circle cx="170" cy="205" r="5" />
+                                    <circle cx="235" cy="205" r="5" />
+                                    <circle cx="365" cy="205" r="5" />
+                                    <circle cx="430" cy="205" r="5" />
                                 </g>
 
                                 <!-- Identificação -->
-                                <text
-                                    x="300"
-                                    y="10"
-                                    text-anchor="middle"
-                                    fill="#dce8ef"
-                                    font-size="9"
+                                <text x="300" y="10" text-anchor="middle" fill="#dce8ef" font-size="9"
                                     font-weight="bold">
                                     ESTRUTURA SUBMARINA
                                 </text>
@@ -1641,11 +1776,121 @@
                     </article>
                 </div>
 
-                    <div class="aviso">
-                        ⓘ Dados, limites e leituras são fictícios para demonstração.
+                <div class="aviso">
+                    ⓘ Dados, limites e leituras são fictícios para demonstração.
                     Não representam parâmetros operacionais reais nem controlam equipamentos.
-                    </div>
+                </div>
             </section>
+
+            <div class="grade-armazenamento">
+                <article class="painel-grafico">
+                    <div class="titulo-painel">
+                        <div>
+                            <h3>Telemetria do tanque</h3>
+                            <p>Variação da temperatura e do nível de armazenamento</p>
+                        </div>
+                        <span>HISTÓRICO • MIN</span>
+                    </div>
+
+                    <div class="area-grafico">
+                        <canvas id="storageChart" role="img"
+                            aria-label="Gráfico de temperatura e nível do tanque"></canvas>
+                    </div>
+
+                    <div class="legenda">
+                        <i class="laranja"></i>
+                        Temperatura (°C)
+                        <i class="ciano"></i>
+                        Nível (%)
+                    </div>
+                </article>
+
+                <article class="painel">
+                    <div class="titulo-painel">
+                        <div>
+                            <h3>Condições de segurança</h3>
+                            <p>Inspeção visual dos principais componentes do tanque</p>
+                        </div>
+                        <span class="rotulo-aovivo">● AO VIVO</span>
+                    </div>
+
+                    <div class="tanque-visual">
+                        <svg class="desenho-tanque" viewBox="0 0 220 300" role="img"
+                            aria-label="Ilustração de tanque vertical de armazenamento">
+                            <defs>
+                                <linearGradient id="corpoTanque" x1="0" y1="0" x2="1" y2="0">
+                                    <stop offset="0%" stop-color="#526f82" />
+                                    <stop offset="48%" stop-color="#b0c1ca" />
+                                    <stop offset="100%" stop-color="#405c70" />
+                                </linearGradient>
+                                <linearGradient id="oleoTanque" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#d99a4b" stop-opacity=".95" />
+                                    <stop offset="100%" stop-color="#9c5e27" stop-opacity=".95" />
+                                </linearGradient>
+                                <clipPath id="recorteTanque">
+                                    <rect x="43" y="61" width="134" height="190" rx="4" />
+                                </clipPath>
+                            </defs>
+
+                            <!-- Base e corpo cilíndrico -->
+                            <path d="M34 62 Q110 22 186 62 L186 246 Q110 281 34 246 Z" fill="url(#corpoTanque)"
+                                stroke="#d2e0e7" stroke-width="2" />
+                            <ellipse cx="110" cy="62" rx="76" ry="23" fill="#9eb2be" stroke="#dce7ec"
+                                stroke-width="2" />
+                            <path d="M34 246 Q110 280 186 246" fill="none" stroke="#dce7ec" stroke-width="2" />
+
+                            <!-- Nível ilustrativo do conteúdo -->
+                            <g clip-path="url(#recorteTanque)">
+                                <rect x="43" y="119" width="134" height="140" fill="url(#oleoTanque)" />
+                                <path d="M43 119 Q76 111 110 119 T177 119" fill="none" stroke="#f3c17b"
+                                    stroke-width="2" />
+                                <path d="M48 145 H172 M48 190 H172 M48 230 H172" stroke="#f8d6a5" stroke-opacity=".28"
+                                    stroke-width="1" />
+                            </g>
+
+                            <!-- Faixas, suportes e detalhes -->
+                            <path d="M34 105 Q110 137 186 105 M34 202 Q110 234 186 202" fill="none" stroke="#d5e1e7"
+                                stroke-width="2" opacity=".75" />
+                            <path d="M25 254 H195 M38 262 H182" stroke="#a9bdc9" stroke-width="5"
+                                stroke-linecap="round" />
+                            <path d="M65 267 V279 M155 267 V279" stroke="#a9bdc9" stroke-width="5" />
+                            <rect x="99" y="24" width="22" height="15" rx="3" fill="#e99a42" stroke="#f5d5a8" />
+                            <path d="M110 24 V13 H145 V24" fill="none" stroke="#b7cbd5" stroke-width="4" />
+                            <circle cx="110" cy="13" r="4" fill="#42bd91" />
+                            <path d="M186 88 H201 V104" fill="none" stroke="#47c5b2" stroke-width="3" />
+                            <circle cx="201" cy="106" r="5" fill="#47c5b2" />
+                            <path d="M34 155 H20 V169" fill="none" stroke="#47c5b2" stroke-width="3" />
+                            <circle cx="20" cy="171" r="5" fill="#47c5b2" />
+                            <text x="110" y="294" text-anchor="middle" fill="#dce8ef" font-size="9"
+                                font-weight="bold">TQ-01 • TANQUE VERTICAL</text>
+                        </svg>
+
+                        <div class="dados-tanque">
+                            <div class="dado-tanque">
+                                <small>NÍVEL ATUAL</small>
+                                <strong id="nivel-tanque">68 <em>%</em></strong>
+                            </div>
+                            <div class="dado-tanque">
+                                <small>TEMPERATURA</small>
+                                <strong id="temperatura-tanque">32,5 <em>°C</em></strong>
+                            </div>
+                            <div class="dado-tanque">
+                                <small>ESTRUTURA</small>
+                                <strong><em>Íntegra</em></strong>
+                            </div>
+                            <div class="dado-tanque">
+                                <small>IDENTIFICAÇÃO</small>
+                                <strong>TQ-01</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rodape-tanque">
+                        <span>Representação esquemática do reservatório</span>
+                        <b>● SENSORES ATIVOS</b>
+                    </div>
+                </article>
+            </div>
 
             <section id="transporte" class="sistema-transporte">
 
@@ -1709,7 +1954,7 @@
                     </article>
                 </div>
 
-                
+
                 <div class="grade-transporte">
                     <article class="painel-mapa">
                         <div class="titulo-painel">
@@ -1724,71 +1969,45 @@
 
                         <div class="mapa" id="map">
 
-                            <svg 
-                                viewBox="0 0 900 430"
-                                preserveAspectRatio="none"
-                                aria-hidden="true"
-                                focusable="false">
-                            
-                                <defs>
-                                    <pattern
-                                        id="grid"
-                                        width="36"
-                                        height="36"
-                                        patternUnits="userSpaceOnUse">
+                            <svg viewBox="0 0 900 430" preserveAspectRatio="none" aria-hidden="true" focusable="false">
 
-                                        <path
-                                            d="M36 0H0V36"
-                                            fill="none"
-                                            stroke="#254359"
-                                            stroke-width="1"
-                                        />
+                                <defs>
+                                    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+
+                                        <path d="M36 0H0V36" fill="none" stroke="#254359" stroke-width="1" />
                                     </pattern>
                                 </defs>
 
-                                <rect
-                                    width="900"
-                                    height="430"
-                                    fill="url(#grid)"
-                                />
+                                <rect width="900" height="430" fill="url(#grid)" />
 
-                                <path
-                                    class="estrada"
-                                    d="M-20 330C120 290 150 360 260 300S430 260 510 300 700 360 930 250M40
+                                <path class="estrada" d="M-20 330C120 290 150 360 260 300S430 260 510 300 700 360 930 250M40
                                     -20C100 90 190 100 240 170S360 220 420 130 620 70 690 -20M280 450C310
-                                    350 390 340 440 270S550 190 640 210 790 170 930 100"
-                                />
+                                    350 390 340 440 270S550 190 640 210 790 170 930 100" />
 
-                                <path
-                                    class="rota-1"
-                                    d="M80 320C180 285 220 310 300 245S470 180 550 220 700 280 820 130"
-                                />
+                                <path class="rota-1"
+                                    d="M80 320C180 285 220 310 300 245S470 180 550 220 700 280 820 130" />
 
-                                <path
-                                    class="rota-2"
-                                    d="M100 80C210 120 260 170 350 150S500 70 620 100 740 160 830 330"
-                                />
+                                <path class="rota-2"
+                                    d="M100 80C210 120 260 170 350 150S500 70 620 100 740 160 830 330" />
 
-                                <path
-                                    class="rota-3"
-                                    d="M160 390C250 350 310 365 400 300S560 230 650 260 760 340 850 370"
-                                />
+                                <path class="rota-3"
+                                    d="M160 390C250 350 310 365 400 300S560 230 650 260 760 340 850 370" />
 
                                 <g class="localizacao">
 
-                                    <circle cx="80" cy="320" r="8"/>
+                                    <circle cx="80" cy="320" r="8" />
                                     <text x="95" y="313">BASE LOGÍSTICA</text>
 
-                                    <circle cx="820" cy="130" r="7"/>
+                                    <circle cx="820" cy="130" r="7" />
                                     <text x="700" y="112">UNIDADE NORTE</text>
 
-                                    <circle cx="100" cy="80" r="7"/>
+                                    <circle cx="100" cy="80" r="7" />
                                     <text x="115" y="72">TERMINAL</text>
 
-                                    <circle cx="830" cy="330" r="7"/>
+                                    <circle cx="830" cy="330" r="7" />
                                     <text x="730" y="355">TERMINAL B</text>
 
-                                    <circle cx="850" cy="370" r="7"/>
+                                    <circle cx="850" cy="370" r="7" />
                                     <text x="720" y="400">DISTRIBUIÇÃO</text>
                                 </g>
                             </svg>
@@ -1845,7 +2064,7 @@
                         <div class="lista-frota">
                             <div class="linha-frota" data-id="TRK-204">
                                 <b class="icone-caminhao">▰</b>
-                            
+
 
                                 <div>
                                     <strong>TRK-204</strong>
@@ -1854,17 +2073,14 @@
 
                                 <em class="estado-veiculo">Em rota</em>
 
-                                <button
-                                    type="button"
-                                    data-locate="TRK-204"
-                                    aria-label="Localizar veículo TRK-204">
+                                <button type="button" data-locate="TRK-204" aria-label="Localizar veículo TRK-204">
                                     ⌖
                                 </button>
                             </div>
 
                             <div class="linha-frota" data-id="TRK-318">
                                 <b class="icone-caminhao">▰</b>
-                            
+
 
                                 <div>
                                     <strong>TRK-318</strong>
@@ -1873,18 +2089,15 @@
 
                                 <em class="estado-veiculo">Em rota</em>
 
-                                <button
-                                    type="button"
-                                    data-locate="TRK-318"
-                                    aria-label="Localizar veículo TRK-318">
+                                <button type="button" data-locate="TRK-318" aria-label="Localizar veículo TRK-318">
                                     ⌖
                                 </button>
                             </div>
-                            
+
 
                             <div class="linha-frota" data-id="TRK-427">
                                 <b class="icone-caminhao">▰</b>
-                            
+
 
                                 <div>
                                     <strong>TRK-427</strong>
@@ -1893,18 +2106,15 @@
 
                                 <em class="estado-veiculo">Em rota</em>
 
-                                <button
-                                    type="button"
-                                    data-locate="TRK-427"
-                                    aria-label="Localizar veículo TRK-427">
+                                <button type="button" data-locate="TRK-427" aria-label="Localizar veículo TRK-427">
                                     ⌖
                                 </button>
                             </div>
-                            
+
 
                             <div class="linha-frota" data-id="TRK-509">
                                 <b class="icone-caminhao">▰</b>
-                            
+
                                 <div>
                                     <strong>TRK-509</strong>
                                     <small>Centro → Terminal B</small>
@@ -1912,16 +2122,13 @@
 
                                 <em class="estado-veiculo">Em rota</em>
 
-                                <button
-                                    type="button"
-                                    data-locate="TRK-509"
-                                    aria-label="Localizar veículo TRK-509">
+                                <button type="button" data-locate="TRK-509" aria-label="Localizar veículo TRK-509">
                                     ⌖
                                 </button>
                             </div>
                         </div>
 
-                        
+
                         <div class="rodape-rota">
                             Exibindo 4 dos 10 veículos
                             <b>● 8 conectados</b>
@@ -1942,10 +2149,7 @@
                         </div>
 
                         <div class="area-grafico">
-                            <canvas
-                                id="mapa_rotas"
-                                role="img"
-                                aria-label="Gráfico de progresso estimado das rotas">
+                            <canvas id="mapa_rotas" role="img" aria-label="Gráfico de progresso estimado das rotas">
                             </canvas>
                         </div>
                     </article>
@@ -1956,7 +2160,7 @@
 
                             <div>
                                 <h3>Simulador de Emergência</h3>
-                            
+
 
                                 <p>Gera uma ocorrência fictícia em um caminhão da frota</p>
                             </div>
@@ -1993,856 +2197,995 @@
             </section>
 
             <footer>
-            © 2026 PetroSync • Centro de monitoramento
+                © 2026 PetroSync • Centro de monitoramento
 
-            <span>
+                <span>
                     Interface demostrativa • Dados não operacionais
                 </span>
             </footer>
         </main>
     </div>
 
-        <div class="notificacao" id="notificacao">
-            <b>!</b>
+    <div class="notificacao" id="notificacao">
+        <b>!</b>
 
-            <div>
-                <strong id="not-titulo">Aviso</strong>
-                <small id="not-texto"></small>
-            </div>
-
-            <button
-                type="button"
-                id="fechar-not"
-                aria-label="Fechar notificação">
-                ×
-            </button>
+        <div>
+            <strong id="not-titulo">Aviso</strong>
+            <small id="not-texto"></small>
         </div>
 
-        <script>
-            const elemento = (id) => document.getElementById(id);
+        <button type="button" id="fechar-not" aria-label="Fechar notificação">
+            ×
+        </button>
+    </div>
 
-            const relogio = elemento("clock");
+    <script>
+        const elemento = (id) => document.getElementById(id);
 
-            const notificacao = elemento("notificacao");
-            const tituloNotificacao = elemento("not-titulo");
-            const textoNotificacao = elemento("not-texto");
-            const fecharNotificacao = elemento("fechar-not");
+        const relogio = elemento("clock");
 
-            let intervaloNotificacao;
-let emergenciaAtiva = false;
+        const notificacao = elemento("notificacao");
+        const tituloNotificacao = elemento("not-titulo");
+        const textoNotificacao = elemento("not-texto");
+        const fecharNotificacao = elemento("fechar-not");
 
-let graficoSubmarino = null;
-let graficoRotas = null;
+        let intervaloNotificacao;
+        let emergenciaAtiva = false;
 
+        let graficoSubmarino = null;
+        let graficoRotas = null;
+        let graficoArmazenamento = null;
 
-function atualizarRelogio() {
-    const agora = new Date();
 
-    const horario = agora.toLocaleTimeString("pt-BR", {
-        hour: "2-digit",
-        minute: "2-digit",
-        second: "2-digit"
-    });
+        function atualizarRelogio() {
+            const agora = new Date();
 
-    if (relogio) {
-        relogio.textContent = horario;
-    }
-}
+            const horario = agora.toLocaleTimeString("pt-BR", {
+                hour: "2-digit",
+                minute: "2-digit",
+                second: "2-digit"
+            });
 
-atualizarRelogio();
-
-setInterval(atualizarRelogio, 1000);
-
-
-function mostrarNotificacao(titulo, mensagem) {
-    if (!notificacao) return;
-
-    tituloNotificacao.textContent = titulo;
-    textoNotificacao.textContent = mensagem;
-
-    notificacao.classList.add("mostrar");
-
-    clearTimeout(intervaloNotificacao);
-
-    intervaloNotificacao = setTimeout(() => {
-        notificacao.classList.remove("mostrar");
-    }, 4500);
-}
-
-function ocultarNotificacao() {
-    notificacao.classList.remove("mostrar");
-}
-
-if (fecharNotificacao) {
-    fecharNotificacao.addEventListener("click", ocultarNotificacao);
-}
-
-
-function atualizarValor(id, valor) {
-    const campo = elemento(id);
-
-    if (!campo) return;
-
-    // Mantém as unidades que estão dentro do elemento.
-    const primeiroTexto = Array.from(campo.childNodes).find(
-        no => no.nodeType === Node.TEXT_NODE
-    );
-
-    if (primeiroTexto) {
-        primeiroTexto.nodeValue = valor + " ";
-    } else {
-        campo.textContent = valor;
-    }
-}
-
-
-
-function criarGraficoSubmarino() {
-    const canvas = elemento("subseaChart");
-
-    if (!canvas || typeof Chart === "undefined") return;
-
-    const contexto = canvas.getContext("2d");
-
-    // Degradê azul para a pressão
-    const degradêAzul = contexto.createLinearGradient(0, 0, 0, 250);
-    degradêAzul.addColorStop(0, "rgba(75, 155, 211, 0.25)");
-    degradêAzul.addColorStop(1, "rgba(75, 155, 211, 0.01)");
-
-    // Degradê laranja para o deslocamento
-    const degradêLaranja = contexto.createLinearGradient(0, 0, 0, 250);
-    degradêLaranja.addColorStop(0, "rgba(233, 154, 66, 0.20)");
-    degradêLaranja.addColorStop(1, "rgba(233, 154, 66, 0.01)");
-
-    graficoSubmarino = new Chart(contexto, {
-        type: "line",
-
-        data: {
-            labels: [
-                "00 min",
-                "05 min",
-                "10 min",
-                "15 min",
-                "20 min",
-                "25 min",
-                "30 min"
-            ],
-
-            datasets: [
-                {
-                    label: "Pressão (bar)",
-
-                    data: [180, 181.5, 182, 183, 182.8, 184, 184.6],
-
-                    borderColor: "#4b9bd3",
-                    backgroundColor: degradêAzul,
-
-                    borderWidth: 3,
-                    tension: 0.45,
-                    fill: true,
-
-                    pointRadius: 3,
-                    pointHoverRadius: 7,
-                    pointBackgroundColor: "#4b9bd3",
-                    pointBorderColor: "#edf4fa",
-                    pointBorderWidth: 2,
-
-                    yAxisID: "y"
-                },
-
-                {
-                    label: "Deslocamento (mm)",
-
-                    data: [1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
-
-                    borderColor: "#e99a42",
-                    backgroundColor: degradêLaranja,
-
-                    borderWidth: 3,
-                    tension: 0.45,
-                    fill: true,
-
-                    pointRadius: 3,
-                    pointHoverRadius: 7,
-                    pointBackgroundColor: "#e99a42",
-                    pointBorderColor: "#edf4fa",
-                    pointBorderWidth: 2,
-
-                    yAxisID: "y1"
-                }
-            ]
-        },
-
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-
-            animation: {
-                duration: 1500,
-                easing: "easeInOutQuart"
-            },
-
-            interaction: {
-                mode: "index",
-                intersect: false
-            },
-
-            plugins: {
-                legend: {
-                    display: true,
-                    position: "top",
-
-                    labels: {
-                        color: "#263746",
-                        usePointStyle: true,
-                        pointStyle: "circle",
-                        padding: 18,
-                        boxWidth: 8,
-                        font: {
-                            size: 10
-                        }
-                    }
-                },
-
-                tooltip: {
-                    backgroundColor: "#081421",
-                    borderColor: "#203b52",
-                    borderWidth: 1,
-
-                    titleColor: "#edf4fa",
-                    bodyColor: "#edf4fa",
-
-                    padding: 12,
-
-                    callbacks: {
-                        label: function (contexto) {
-                            const unidade = contexto.dataset.label;
-
-                            return unidade + ": " + contexto.raw;
-                        }
-                    }
-                }
-            },
-
-            scales: {
-                x: {
-                    title: {
-                        display: true,
-                        text: "Tempo de monitoramento",
-                        color: "#71808d",
-                        font: {
-                            size: 10
-                        }
-                    },
-
-                    grid: {
-                        display: false
-                    },
-
-                    ticks: {
-                        color: "#71808d",
-                        font: {
-                            size: 9
-                        }
-                    }
-                },
-
-                y: {
-                    position: "left",
-
-                    min: 175,
-                    max: 190,
-
-                    title: {
-                        display: true,
-                        text: "Pressão (bar)",
-                        color: "#4b9bd3",
-                        font: {
-                            size: 10
-                        }
-                    },
-
-                    grid: {
-                        color: "#203b5260"
-                    },
-
-                    ticks: {
-                        color: "#4b9bd3",
-                        font: {
-                            size: 9
-                        }
-                    }
-                },
-
-                y1: {
-                    position: "right",
-
-                    min: 0,
-                    max: 5,
-
-                    title: {
-                        display: true,
-                        text: "Deslocamento (mm)",
-                        color: "#e99a42",
-                        font: {
-                            size: 10
-                        }
-                    },
-
-                    grid: {
-                        drawOnChartArea: false
-                    },
-
-                    ticks: {
-                        color: "#e99a42",
-                        font: {
-                            size: 9
-                        }
-                    }
-                }
+            if (relogio) {
+                relogio.textContent = horario;
             }
         }
-    });
-}
+
+        atualizarRelogio();
+
+        setInterval(atualizarRelogio, 1000);
 
 
-function criarGraficoRotas() {
-    const canvas = elemento("mapa_rotas");
+        function mostrarNotificacao(titulo, mensagem) {
+            if (!notificacao) return;
 
-    if (!canvas || typeof Chart === "undefined") return;
+            tituloNotificacao.textContent = titulo;
+            textoNotificacao.textContent = mensagem;
 
-    const contexto = canvas.getContext("2d");
+            notificacao.classList.add("mostrar");
 
-    // Cria um degradê para preencher a área do gráfico
-    const degradê = contexto.createLinearGradient(0, 0, 0, 250);
+            clearTimeout(intervaloNotificacao);
 
-    degradê.addColorStop(0, "rgba(75, 155, 211, 0.35)");
-    degradê.addColorStop(1, "rgba(75, 155, 211, 0.01)");
+            intervaloNotificacao = setTimeout(() => {
+                notificacao.classList.remove("mostrar");
+            }, 4500);
+        }
 
-    graficoRotas = new Chart(contexto, {
-        type: "line",
+        function ocultarNotificacao() {
+            notificacao.classList.remove("mostrar");
+        }
 
-        data: {
-            labels: [
-                "Norte",
-                "Sul",
-                "Leste",
-                "Oeste",
-                "Central"
-            ],
+        if (fecharNotificacao) {
+            fecharNotificacao.addEventListener("click", ocultarNotificacao);
+        }
 
-            datasets: [
-                {
-                    label: "Progresso",
 
-                    data: [82, 65, 91, 48, 73],
+        function atualizarValor(id, valor) {
+            const campo = elemento(id);
 
-                    borderColor: "#4b9bd3",
-                    backgroundColor: degradê,
+            if (!campo) return;
 
-                    borderWidth: 3,
-                    fill: true,
+            // Mantém as unidades que estão dentro do elemento.
+            const primeiroTexto = Array.from(campo.childNodes).find(
+                no => no.nodeType === Node.TEXT_NODE
+            );
 
-                    // Deixa a linha curva
-                    tension: 0.45,
-
-                    // Aparência dos pontos
-                    pointRadius: 4,
-                    pointHoverRadius: 7,
-                    pointBackgroundColor: "#4b9bd3",
-                    pointBorderColor: "#edf4fa",
-                    pointBorderWidth: 2
-                }
-            ]
-        },
-
-        options: {
-            responsive: true,
-            maintainAspectRatio: false,
-
-            // Animação de entrada
-            animation: {
-                duration: 1400,
-                easing: "easeInOutQuart"
-            },
-
-            interaction: {
-                mode: "index",
-                intersect: false
-            },
-
-            plugins: {
-                legend: {
-                    display: false
-                },
-
-                tooltip: {
-                    backgroundColor: "#081421",
-                    borderColor: "#203b52",
-                    borderWidth: 1,
-                    titleColor: "#edf4fa",
-                    bodyColor: "#edf4fa",
-
-                    callbacks: {
-                        label: function (contexto) {
-                            return contexto.raw + "% concluído";
-                        }
-                    }
-                }
-            },
-
-            scales: {
-                x: {
-                    grid: {
-                        display: false
-                    },
-
-                    ticks: {
-                        color: "#71808d",
-                        font: {
-                            size: 10
-                        }
-                    }
-                },
-
-                y: {
-                    min: 0,
-                    max: 100,
-
-                    grid: {
-                        color: "#203b5260"
-                    },
-
-                    ticks: {
-                        color: "#71808d",
-
-                        callback: function (valor) {
-                            return valor + "%";
-                        }
-                    }
-                }
+            if (primeiroTexto) {
+                primeiroTexto.nodeValue = valor + " ";
+            } else {
+                campo.textContent = valor;
             }
         }
-    });
-}
-
-
-function atualizarTelemetria() {
-    // Valores fictícios para demonstração.
-    const pressao = Number((184.6 + (Math.random() * 1.2 - 0.6)).toFixed(1));
-
-    const profundidade = Math.round(
-        1248 + (Math.random() * 4 - 2)
-    );
-
-    const deslocamento = Number(
-        (2.4 + (Math.random() * 0.2 - 0.1)).toFixed(2)
-    );
-
-    atualizarValor("pressão", pressao.toFixed(1));
-    atualizarValor("produndidade", profundidade.toLocaleString("pt-BR"));
-    atualizarValor("deslocamento", deslocamento.toFixed(2));
-
-    const movimento = elemento("movimento");
-
-    if (movimento) {
-        movimento.textContent = deslocamento.toFixed(2) + " mm";
-    }
-
-    // Atualiza os gráficos com os novos valores.
-    if (graficoSubmarino) {
-        const dadosPressao = graficoSubmarino.data.datasets[0].data;
-        const dadosDeslocamento = graficoSubmarino.data.datasets[1].data;
-
-        dadosPressao.push(pressao);
-        dadosDeslocamento.push(deslocamento);
-
-        dadosPressao.shift();
-        dadosDeslocamento.shift();
-
-        graficoSubmarino.update("none");
-    }
-}
 
 
 
-function atualizarComunicacao() {
-    const canais = [
-        {
-            valor: "gps",
-            barra: "gps-barra",
-            inicial: 98
-        },
-        {
-            valor: "radio",
-            barra: "radio-barra",
-            inicial: 94
-        },
-        {
-            valor: "wifi",
-            barra: "wifi-barra",
-            inicial: 91
-        },
-        {
-            valor: "acustic",
-            barra: "acustico-barra",
-            inicial: 95
+        function criarGraficoSubmarino() {
+            const canvas = elemento("subseaChart");
+
+            if (!canvas || typeof Chart === "undefined") return;
+
+            const contexto = canvas.getContext("2d");
+
+            // Degradê azul para a pressão
+            const degradêAzul = contexto.createLinearGradient(0, 0, 0, 250);
+            degradêAzul.addColorStop(0, "rgba(75, 155, 211, 0.25)");
+            degradêAzul.addColorStop(1, "rgba(75, 155, 211, 0.01)");
+
+            // Degradê laranja para o deslocamento
+            const degradêLaranja = contexto.createLinearGradient(0, 0, 0, 250);
+            degradêLaranja.addColorStop(0, "rgba(233, 154, 66, 0.20)");
+            degradêLaranja.addColorStop(1, "rgba(233, 154, 66, 0.01)");
+
+            graficoSubmarino = new Chart(contexto, {
+                type: "line",
+
+                data: {
+                    labels: [
+                        "00 min",
+                        "05 min",
+                        "10 min",
+                        "15 min",
+                        "20 min",
+                        "25 min",
+                        "30 min"
+                    ],
+
+                    datasets: [
+                        {
+                            label: "Pressão (bar)",
+
+                            data: [180, 181.5, 182, 183, 182.8, 184, 184.6],
+
+                            borderColor: "#4b9bd3",
+                            backgroundColor: degradêAzul,
+
+                            borderWidth: 3,
+                            tension: 0.45,
+                            fill: true,
+
+                            pointRadius: 3,
+                            pointHoverRadius: 7,
+                            pointBackgroundColor: "#4b9bd3",
+                            pointBorderColor: "#edf4fa",
+                            pointBorderWidth: 2,
+
+                            yAxisID: "y"
+                        },
+
+                        {
+                            label: "Deslocamento (mm)",
+
+                            data: [1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+
+                            borderColor: "#e99a42",
+                            backgroundColor: degradêLaranja,
+
+                            borderWidth: 3,
+                            tension: 0.45,
+                            fill: true,
+
+                            pointRadius: 3,
+                            pointHoverRadius: 7,
+                            pointBackgroundColor: "#e99a42",
+                            pointBorderColor: "#edf4fa",
+                            pointBorderWidth: 2,
+
+                            yAxisID: "y1"
+                        }
+                    ]
+                },
+
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+
+                    animation: {
+                        duration: 1500,
+                        easing: "easeInOutQuart"
+                    },
+
+                    interaction: {
+                        mode: "index",
+                        intersect: false
+                    },
+
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: "top",
+
+                            labels: {
+                                color: "#263746",
+                                usePointStyle: true,
+                                pointStyle: "circle",
+                                padding: 18,
+                                boxWidth: 8,
+                                font: {
+                                    size: 10
+                                }
+                            }
+                        },
+
+                        tooltip: {
+                            backgroundColor: "#081421",
+                            borderColor: "#203b52",
+                            borderWidth: 1,
+
+                            titleColor: "#edf4fa",
+                            bodyColor: "#edf4fa",
+
+                            padding: 12,
+
+                            callbacks: {
+                                label: function (contexto) {
+                                    const unidade = contexto.dataset.label;
+
+                                    return unidade + ": " + contexto.raw;
+                                }
+                            }
+                        }
+                    },
+
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: "Tempo de monitoramento",
+                                color: "#71808d",
+                                font: {
+                                    size: 10
+                                }
+                            },
+
+                            grid: {
+                                display: false
+                            },
+
+                            ticks: {
+                                color: "#71808d",
+                                font: {
+                                    size: 9
+                                }
+                            }
+                        },
+
+                        y: {
+                            position: "left",
+
+                            min: 175,
+                            max: 190,
+
+                            title: {
+                                display: true,
+                                text: "Pressão (bar)",
+                                color: "#4b9bd3",
+                                font: {
+                                    size: 10
+                                }
+                            },
+
+                            grid: {
+                                color: "#203b5260"
+                            },
+
+                            ticks: {
+                                color: "#4b9bd3",
+                                font: {
+                                    size: 9
+                                }
+                            }
+                        },
+
+                        y1: {
+                            position: "right",
+
+                            min: 0,
+                            max: 5,
+
+                            title: {
+                                display: true,
+                                text: "Deslocamento (mm)",
+                                color: "#e99a42",
+                                font: {
+                                    size: 10
+                                }
+                            },
+
+                            grid: {
+                                drawOnChartArea: false
+                            },
+
+                            ticks: {
+                                color: "#e99a42",
+                                font: {
+                                    size: 9
+                                }
+                            }
+                        }
+                    }
+                }
+            });
         }
-    ];
 
-    canais.forEach(canal => {
-        const variacao = Math.floor(Math.random() * 5) - 2;
+        function criarGraficoArmazenamento() {
+            const canvas = elemento("storageChart");
 
-        const valor = Math.max(
-            80,
-            Math.min(100, canal.inicial + variacao)
-        );
+            if (!canvas || typeof Chart === "undefined") return;
 
-        const campo = elemento(canal.valor);
-        const barra = elemento(canal.barra);
+            const contexto = canvas.getContext("2d");
+            const degradêTemperatura = contexto.createLinearGradient(0, 0, 0, 250);
+            degradêTemperatura.addColorStop(0, "rgba(223, 139, 56, 0.25)");
+            degradêTemperatura.addColorStop(1, "rgba(223, 139, 56, 0.01)");
 
-        if (campo) {
-            campo.textContent = valor + "%";
+            const degradêNivel = contexto.createLinearGradient(0, 0, 0, 250);
+            degradêNivel.addColorStop(0, "rgba(38, 159, 145, 0.22)");
+            degradêNivel.addColorStop(1, "rgba(38, 159, 145, 0.01)");
+
+            graficoArmazenamento = new Chart(contexto, {
+                type: "line",
+                data: {
+                    labels: ["00 min", "05 min", "10 min", "15 min", "20 min", "25 min", "30 min"],
+                    datasets: [
+                        {
+                            label: "Temperatura (°C)",
+                            data: [31.8, 32.0, 32.1, 32.3, 32.2, 32.4, 32.5],
+                            borderColor: "#df8b38",
+                            backgroundColor: degradêTemperatura,
+                            borderWidth: 3,
+                            tension: 0.45,
+                            fill: true,
+                            pointRadius: 3,
+                            pointHoverRadius: 7,
+                            pointBackgroundColor: "#df8b38",
+                            pointBorderColor: "#edf4fa",
+                            pointBorderWidth: 2,
+                            yAxisID: "y"
+                        },
+                        {
+                            label: "Nível (%)",
+                            data: [65, 66, 66, 67, 67, 68, 68],
+                            borderColor: "#269f91",
+                            backgroundColor: degradêNivel,
+                            borderWidth: 3,
+                            tension: 0.45,
+                            fill: true,
+                            pointRadius: 3,
+                            pointHoverRadius: 7,
+                            pointBackgroundColor: "#269f91",
+                            pointBorderColor: "#edf4fa",
+                            pointBorderWidth: 2,
+                            yAxisID: "y1"
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    animation: { duration: 1300, easing: "easeInOutQuart" },
+                    interaction: { mode: "index", intersect: false },
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        tooltip: {
+                            backgroundColor: "#081421",
+                            borderColor: "#203b52",
+                            borderWidth: 1,
+                            titleColor: "#edf4fa",
+                            bodyColor: "#edf4fa",
+                            padding: 12
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: {
+                                display: true,
+                                text: "Tempo de monitoramento",
+                                color: "#71808d",
+                                font: { size: 10 }
+                            },
+                            grid: { display: false },
+                            ticks: { color: "#71808d", font: { size: 9 } }
+                        },
+                        y: {
+                            position: "left",
+                            min: 25,
+                            max: 40,
+                            title: {
+                                display: true,
+                                text: "Temperatura (°C)",
+                                color: "#df8b38",
+                                font: { size: 10 }
+                            },
+                            grid: { color: "#203b5260" },
+                            ticks: { color: "#df8b38", font: { size: 9 } }
+                        },
+                        y1: {
+                            position: "right",
+                            min: 0,
+                            max: 100,
+                            title: {
+                                display: true,
+                                text: "Nível (%)",
+                                color: "#269f91",
+                                font: { size: 10 }
+                            },
+                            grid: { drawOnChartArea: false },
+                            ticks: {
+                                color: "#269f91",
+                                font: { size: 9 },
+                                callback: valor => valor + "%"
+                            }
+                        }
+                    }
+                }
+            });
         }
 
-        if (barra) {
-            barra.style.width = valor + "%";
-        }
-    });
-}
+        function atualizarArmazenamento() {
+            // Leituras fictícias, usadas apenas para demonstrar a interface.
+            const temperatura = Number((32.5 + (Math.random() * 0.6 - 0.3)).toFixed(1));
+            const nivel = Math.max(60, Math.min(75, Math.round(68 + (Math.random() * 2 - 1))));
 
+            atualizarValor("temperatura-tanque", temperatura.toFixed(1));
+            atualizarValor("nivel-tanque", nivel);
 
-const caminhoes = [
-    {
-        id: "TRK-204",
-        classe: ".caminhao-1",
-        esquerda: 34,
-        topo: 57
-    },
+            if (!graficoArmazenamento) return;
 
-    {
-        id: "TRK-318",
-        classe: ".caminhao-2",
-        esquerda: 66,
-        topo: 26
-    },
+            const dadosTemperatura = graficoArmazenamento.data.datasets[0].data;
+            const dadosNivel = graficoArmazenamento.data.datasets[1].data;
 
-    {
-        id: "TRK-427",
-        classe: ".caminhao-3",
-        esquerda: 48,
-        topo: 72
-    },
+            dadosTemperatura.push(temperatura);
+            dadosNivel.push(nivel);
 
-    {
-        id: "TRK-509",
-        classe: ".caminhao-4",
-        esquerda: 76,
-        topo: 62
-    }
-];
+            dadosTemperatura.shift();
+            dadosNivel.shift();
 
-function posicionarCaminhoes() {
-    caminhoes.forEach(caminhao => {
-        const veiculo = document.querySelector(caminhao.classe);
-
-        if (!veiculo) return;
-
-        veiculo.style.left = caminhao.esquerda + "%";
-        veiculo.style.top = caminhao.topo + "%";
-    });
-}
-
-function movimentarCaminhoes() {
-    caminhoes.forEach(caminhao => {
-        const veiculo = document.querySelector(caminhao.classe);
-
-        if (!veiculo) return;
-
-        // Não movimenta o caminhão que está com ocorrência ativa.
-        if (emergenciaAtiva && caminhao.id === veiculoEmEmergencia) {
-            return;
+            graficoArmazenamento.update("none");
         }
 
-        caminhao.esquerda += Math.random() * 4 - 2;
-        caminhao.topo += Math.random() * 4 - 2;
-
-        // Mantém os veículos dentro do mapa.
-        caminhao.esquerda = Math.max(
-            5,
-            Math.min(88, caminhao.esquerda)
-        );
-
-        caminhao.topo = Math.max(
-            12,
-            Math.min(82, caminhao.topo)
-        );
-
-        veiculo.style.left = caminhao.esquerda + "%";
-        veiculo.style.top = caminhao.topo + "%";
-    });
-
-    const tempoMapa = elemento("tempo-mapa");
-
-    if (tempoMapa) {
-        tempoMapa.textContent = new Date().toLocaleTimeString("pt-BR");
-    }
-}
 
 
-function localizarVeiculo(id) {
-    const caminhao = caminhoes.find(
-        item => item.id === id
-    );
+        function criarGraficoRotas() {
+            const canvas = elemento("mapa_rotas");
 
-    if (!caminhao) return;
+            if (!canvas || typeof Chart === "undefined") return;
 
-    // Remove a seleção anterior.
-    document.querySelectorAll(".linha-frota").forEach(linha => {
-        linha.classList.remove("selecionado");
-    });
+            const contexto = canvas.getContext("2d");
 
-    // Seleciona o veículo correspondente.
-    const linha = document.querySelector(
-        `.linha-frota[data-id="${id}"]`
-    );
+            // Cria um degradê para preencher a área do gráfico
+            const degradê = contexto.createLinearGradient(0, 0, 0, 250);
 
-    if (linha) {
-        linha.classList.add("selecionado");
-    }
+            degradê.addColorStop(0, "rgba(75, 155, 211, 0.35)");
+            degradê.addColorStop(1, "rgba(75, 155, 211, 0.01)");
 
-    // Destaca o caminhão no mapa.
-    const veiculo = document.querySelector(caminhao.classe);
+            graficoRotas = new Chart(contexto, {
+                type: "line",
 
-    if (veiculo) {
-        veiculo.style.zIndex = "5";
-        veiculo.style.transform = "scale(1.3)";
+                data: {
+                    labels: [
+                        "Norte",
+                        "Sul",
+                        "Leste",
+                        "Oeste",
+                        "Central"
+                    ],
 
-        setTimeout(() => {
-            veiculo.style.transform = "scale(1)";
-            veiculo.style.zIndex = "2";
-        }, 1500);
-    }
+                    datasets: [
+                        {
+                            label: "Progresso",
 
-    mostrarNotificacao(
-        "Veículo localizado",
-        "O veículo " + id + " foi destacado no mapa."
-    );
-}
+                            data: [82, 65, 91, 48, 73],
 
-// Eventos dos botões de localização.
-document.querySelectorAll("[data-locate]").forEach(botao => {
-    botao.addEventListener("click", () => {
-        localizarVeiculo(botao.dataset.locate);
-    });
-});
+                            borderColor: "#4b9bd3",
+                            backgroundColor: degradê,
 
+                            borderWidth: 3,
+                            fill: true,
 
+                            // Deixa a linha curva
+                            tension: 0.45,
 
-let veiculoEmEmergencia = null;
+                            // Aparência dos pontos
+                            pointRadius: 4,
+                            pointHoverRadius: 7,
+                            pointBackgroundColor: "#4b9bd3",
+                            pointBorderColor: "#edf4fa",
+                            pointBorderWidth: 2
+                        }
+                    ]
+                },
 
-const botaoEmergencia = elemento("botao-emergencia");
-const botaoEncerrar = elemento("botao-encerrar");
-const selecionarCaminhao = elemento("selecionar-caminhao");
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
 
-const indicadorIncidentes = elemento("incidentes");
-const descricaoIncidentes = elemento("captar-incicentes");
-const statusFrota = elemento("status-fleet");
+                    // Animação de entrada
+                    animation: {
+                        duration: 1400,
+                        easing: "easeInOutQuart"
+                    },
 
-function simularEmergencia() {
-    if (emergenciaAtiva) {
-        mostrarNotificacao(
-            "Ocorrência em andamento",
-            "Encerre a simulação atual antes de iniciar outra."
-        );
+                    interaction: {
+                        mode: "index",
+                        intersect: false
+                    },
 
-        return;
-    }
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
 
-    const veiculo = selecionarCaminhao.value;
+                        tooltip: {
+                            backgroundColor: "#081421",
+                            borderColor: "#203b52",
+                            borderWidth: 1,
+                            titleColor: "#edf4fa",
+                            bodyColor: "#edf4fa",
 
-    veiculoEmEmergencia = veiculo;
-    emergenciaAtiva = true;
+                            callbacks: {
+                                label: function (contexto) {
+                                    return contexto.raw + "% concluído";
+                                }
+                            }
+                        }
+                    },
 
-    // Atualiza os indicadores.
-    atualizarValor("falhas", "04");
-    atualizarValor("incidentes", "01");
+                    scales: {
+                        x: {
+                            grid: {
+                                display: false
+                            },
 
-    if (descricaoIncidentes) {
-        descricaoIncidentes.textContent =
-            "Ocorrência simulada em " + veiculo;
-    }
+                            ticks: {
+                                color: "#71808d",
+                                font: {
+                                    size: 10
+                                }
+                            }
+                        },
 
-    if (statusFrota) {
-        statusFrota.textContent = "● OCORRÊNCIA SIMULADA";
-        statusFrota.style.color = "#e36e70";
-        statusFrota.style.background = "#e36e7020";
-        statusFrota.style.borderColor = "#e36e70";
-    }
+                        y: {
+                            min: 0,
+                            max: 100,
 
-    // Atualiza o estado do veículo na lista.
-    const linha = document.querySelector(
-        `.linha-frota[data-id="${veiculo}"]`
-    );
+                            grid: {
+                                color: "#203b5260"
+                            },
 
-    if (linha) {
-        const estado = linha.querySelector(".estado-veiculo");
+                            ticks: {
+                                color: "#71808d",
 
-        if (estado) {
-            estado.textContent = "Ocorrência";
-            estado.style.color = "#e36e70";
+                                callback: function (valor) {
+                                    return valor + "%";
+                                }
+                            }
+                        }
+                    }
+                }
+            });
         }
-    }
 
-    // Destaca o veículo no mapa.
-    const caminhao = caminhoes.find(
-        item => item.id === veiculo
-    );
 
-    if (caminhao) {
-        const elementoCaminhao = document.querySelector(caminhao.classe);
+        function atualizarTelemetria() {
+            // Valores fictícios para demonstração.
+            const pressao = Number((184.6 + (Math.random() * 1.2 - 0.6)).toFixed(1));
 
-        if (elementoCaminhao) {
-            elementoCaminhao.style.background = "#e36e70";
-            elementoCaminhao.style.border = "2px solid white";
+            const profundidade = Math.round(
+                1248 + (Math.random() * 4 - 2)
+            );
+
+            const deslocamento = Number(
+                (2.4 + (Math.random() * 0.2 - 0.1)).toFixed(2)
+            );
+
+            atualizarValor("pressão", pressao.toFixed(1));
+            atualizarValor("produndidade", profundidade.toLocaleString("pt-BR"));
+            atualizarValor("deslocamento", deslocamento.toFixed(2));
+
+            const movimento = elemento("movimento");
+
+            if (movimento) {
+                movimento.textContent = deslocamento.toFixed(2) + " mm";
+            }
+
+            // Atualiza os gráficos com os novos valores.
+            if (graficoSubmarino) {
+                const dadosPressao = graficoSubmarino.data.datasets[0].data;
+                const dadosDeslocamento = graficoSubmarino.data.datasets[1].data;
+
+                dadosPressao.push(pressao);
+                dadosDeslocamento.push(deslocamento);
+
+                dadosPressao.shift();
+                dadosDeslocamento.shift();
+
+                graficoSubmarino.update("none");
+            }
         }
-    }
 
-    botaoEmergencia.disabled = true;
-    botaoEncerrar.disabled = false;
 
-    mostrarNotificacao(
-        "Emergência simulada",
-        "Uma ocorrência fictícia foi registrada no veículo " + veiculo + "."
-    );
-}
 
-function encerrarEmergencia() {
-    if (!emergenciaAtiva) return;
+        function atualizarComunicacao() {
+            const canais = [
+                {
+                    valor: "gps",
+                    barra: "gps-barra",
+                    inicial: 98
+                },
+                {
+                    valor: "radio",
+                    barra: "radio-barra",
+                    inicial: 94
+                },
+                {
+                    valor: "wifi",
+                    barra: "wifi-barra",
+                    inicial: 91
+                },
+                {
+                    valor: "acustic",
+                    barra: "acustico-barra",
+                    inicial: 95
+                }
+            ];
 
-    const veiculo = veiculoEmEmergencia;
+            canais.forEach(canal => {
+                const variacao = Math.floor(Math.random() * 5) - 2;
 
-    emergenciaAtiva = false;
-    veiculoEmEmergencia = null;
+                const valor = Math.max(
+                    80,
+                    Math.min(100, canal.inicial + variacao)
+                );
 
-    // Restaura os indicadores.
-    atualizarValor("falhas", "03");
-    atualizarValor("incidentes", "00");
+                const campo = elemento(canal.valor);
+                const barra = elemento(canal.barra);
 
-    if (descricaoIncidentes) {
-        descricaoIncidentes.textContent =
-            "Nenhuma emergência simulada";
-    }
+                if (campo) {
+                    campo.textContent = valor + "%";
+                }
 
-    if (statusFrota) {
-        statusFrota.textContent = "● FROTA OPERACIONAL";
-        statusFrota.style.color = "";
-        statusFrota.style.background = "";
-        statusFrota.style.borderColor = "";
-    }
-
-    // Restaura o estado do veículo.
-    const linha = document.querySelector(
-        `.linha-frota[data-id="${veiculo}"]`
-    );
-
-    if (linha) {
-        const estado = linha.querySelector(".estado-veiculo");
-
-        if (estado) {
-            estado.textContent = "Em rota";
-            estado.style.color = "";
+                if (barra) {
+                    barra.style.width = valor + "%";
+                }
+            });
         }
-    }
 
-    // Restaura a aparência do caminhão.
-    const caminhao = caminhoes.find(
-        item => item.id === veiculo
-    );
 
-    if (caminhao) {
-        const elementoCaminhao = document.querySelector(caminhao.classe);
+        const caminhoes = [
+            {
+                id: "TRK-204",
+                classe: ".caminhao-1",
+                esquerda: 34,
+                topo: 57
+            },
 
-        if (elementoCaminhao) {
-            const cores = {
-                "TRK-204": "#4b9bd3",
-                "TRK-318": "#e99a42",
-                "TRK-427": "#47c5b2",
-                "TRK-509": "#42bd91"
-            };
+            {
+                id: "TRK-318",
+                classe: ".caminhao-2",
+                esquerda: 66,
+                topo: 26
+            },
 
-            elementoCaminhao.style.background = cores[veiculo];
-            elementoCaminhao.style.border = "1px solid #ffffff50";
+            {
+                id: "TRK-427",
+                classe: ".caminhao-3",
+                esquerda: 48,
+                topo: 72
+            },
+
+            {
+                id: "TRK-509",
+                classe: ".caminhao-4",
+                esquerda: 76,
+                topo: 62
+            }
+        ];
+
+        function posicionarCaminhoes() {
+            caminhoes.forEach(caminhao => {
+                const veiculo = document.querySelector(caminhao.classe);
+
+                if (!veiculo) return;
+
+                veiculo.style.left = caminhao.esquerda + "%";
+                veiculo.style.top = caminhao.topo + "%";
+            });
         }
-    }
 
-    botaoEmergencia.disabled = false;
-    botaoEncerrar.disabled = true;
+        function movimentarCaminhoes() {
+            caminhoes.forEach(caminhao => {
+                const veiculo = document.querySelector(caminhao.classe);
 
-    mostrarNotificacao(
-        "Simulação encerrada",
-        "A ocorrência fictícia do veículo " + veiculo + " foi encerrada."
-    );
-}
+                if (!veiculo) return;
 
-if (botaoEmergencia) {
-    botaoEmergencia.addEventListener("click", simularEmergencia);
-}
+                // Não movimenta o caminhão que está com ocorrência ativa.
+                if (emergenciaAtiva && caminhao.id === veiculoEmEmergencia) {
+                    return;
+                }
 
-if (botaoEncerrar) {
-    botaoEncerrar.addEventListener("click", encerrarEmergencia);
-}
+                caminhao.esquerda += Math.random() * 4 - 2;
+                caminhao.topo += Math.random() * 4 - 2;
+
+                // Mantém os veículos dentro do mapa.
+                caminhao.esquerda = Math.max(
+                    5,
+                    Math.min(88, caminhao.esquerda)
+                );
+
+                caminhao.topo = Math.max(
+                    12,
+                    Math.min(82, caminhao.topo)
+                );
+
+                veiculo.style.left = caminhao.esquerda + "%";
+                veiculo.style.top = caminhao.topo + "%";
+            });
+
+            const tempoMapa = elemento("tempo-mapa");
+
+            if (tempoMapa) {
+                tempoMapa.textContent = new Date().toLocaleTimeString("pt-BR");
+            }
+        }
 
 
+        function localizarVeiculo(id) {
+            const caminhao = caminhoes.find(
+                item => item.id === id
+            );
 
-if (selecionarCaminhao) {
-    selecionarCaminhao.addEventListener("change", () => {
-        const veiculo = selecionarCaminhao.value;
+            if (!caminhao) return;
 
-        mostrarNotificacao(
-            "Veículo selecionado",
-            "Veículo escolhido: " + veiculo
-        );
-    });
-}
+            // Remove a seleção anterior.
+            document.querySelectorAll(".linha-frota").forEach(linha => {
+                linha.classList.remove("selecionado");
+            });
 
+            // Seleciona o veículo correspondente.
+            const linha = document.querySelector(
+                `.linha-frota[data-id="${id}"]`
+            );
 
+            if (linha) {
+                linha.classList.add("selecionado");
+            }
 
-const linksNavegacao = document.querySelectorAll(
-    ".link-nav, .link-nav-transporte"
-);
+            // Destaca o caminhão no mapa.
+            const veiculo = document.querySelector(caminhao.classe);
 
-linksNavegacao.forEach(link => {
-    link.addEventListener("click", () => {
-        linksNavegacao.forEach(item => {
-            item.classList.remove("ativo");
+            if (veiculo) {
+                veiculo.style.zIndex = "5";
+                veiculo.style.transform = "scale(1.3)";
+
+                setTimeout(() => {
+                    veiculo.style.transform = "scale(1)";
+                    veiculo.style.zIndex = "2";
+                }, 1500);
+            }
+
+            mostrarNotificacao(
+                "Veículo localizado",
+                "O veículo " + id + " foi destacado no mapa."
+            );
+        }
+
+        // Eventos dos botões de localização.
+        document.querySelectorAll("[data-locate]").forEach(botao => {
+            botao.addEventListener("click", () => {
+                localizarVeiculo(botao.dataset.locate);
+            });
         });
 
-        link.classList.add("ativo");
-    });
-});
 
 
-function iniciarSistema() {
-    // Cria os gráficos.
-    criarGraficoSubmarino();
-    criarGraficoRotas();
+        let veiculoEmEmergencia = null;
 
-    // Posiciona os veículos no mapa.
-    posicionarCaminhoes();
+        const botaoEmergencia = elemento("botao-emergencia");
+        const botaoEncerrar = elemento("botao-encerrar");
+        const selecionarCaminhao = elemento("selecionar-caminhao");
 
-    // Atualiza a telemetria periodicamente.
-    setInterval(atualizarTelemetria, 5000);
+        const indicadorIncidentes = elemento("incidentes");
+        const descricaoIncidentes = elemento("captar-incicentes");
+        const statusFrota = elemento("status-fleet");
 
-    // Atualiza os canais de comunicação.
-    setInterval(atualizarComunicacao, 6000);
+        function simularEmergencia() {
+            if (emergenciaAtiva) {
+                mostrarNotificacao(
+                    "Ocorrência em andamento",
+                    "Encerre a simulação atual antes de iniciar outra."
+                );
 
-    // Movimenta os caminhões.
-    setInterval(movimentarCaminhoes, 3000);
-}
+                return;
+            }
 
-iniciarSistema();
-        </script>
-    
+            const veiculo = selecionarCaminhao.value;
+
+            veiculoEmEmergencia = veiculo;
+            emergenciaAtiva = true;
+
+            // Atualiza os indicadores.
+            atualizarValor("falhas", "04");
+            atualizarValor("incidentes", "01");
+
+            if (descricaoIncidentes) {
+                descricaoIncidentes.textContent =
+                    "Ocorrência simulada em " + veiculo;
+            }
+
+            if (statusFrota) {
+                statusFrota.textContent = "● OCORRÊNCIA SIMULADA";
+                statusFrota.style.color = "#e36e70";
+                statusFrota.style.background = "#e36e7020";
+                statusFrota.style.borderColor = "#e36e70";
+            }
+
+            // Atualiza o estado do veículo na lista.
+            const linha = document.querySelector(
+                `.linha-frota[data-id="${veiculo}"]`
+            );
+
+            if (linha) {
+                const estado = linha.querySelector(".estado-veiculo");
+
+                if (estado) {
+                    estado.textContent = "Ocorrência";
+                    estado.style.color = "#e36e70";
+                }
+            }
+
+            // Destaca o veículo no mapa.
+            const caminhao = caminhoes.find(
+                item => item.id === veiculo
+            );
+
+            if (caminhao) {
+                const elementoCaminhao = document.querySelector(caminhao.classe);
+
+                if (elementoCaminhao) {
+                    elementoCaminhao.style.background = "#e36e70";
+                    elementoCaminhao.style.border = "2px solid white";
+                }
+            }
+
+            botaoEmergencia.disabled = true;
+            botaoEncerrar.disabled = false;
+
+            mostrarNotificacao(
+                "Emergência simulada",
+                "Uma ocorrência fictícia foi registrada no veículo " + veiculo + "."
+            );
+        }
+
+        function encerrarEmergencia() {
+            if (!emergenciaAtiva) return;
+
+            const veiculo = veiculoEmEmergencia;
+
+            emergenciaAtiva = false;
+            veiculoEmEmergencia = null;
+
+            // Restaura os indicadores.
+            atualizarValor("falhas", "03");
+            atualizarValor("incidentes", "00");
+
+            if (descricaoIncidentes) {
+                descricaoIncidentes.textContent =
+                    "Nenhuma emergência simulada";
+            }
+
+            if (statusFrota) {
+                statusFrota.textContent = "● FROTA OPERACIONAL";
+                statusFrota.style.color = "";
+                statusFrota.style.background = "";
+                statusFrota.style.borderColor = "";
+            }
+
+            // Restaura o estado do veículo.
+            const linha = document.querySelector(
+                `.linha-frota[data-id="${veiculo}"]`
+            );
+
+            if (linha) {
+                const estado = linha.querySelector(".estado-veiculo");
+
+                if (estado) {
+                    estado.textContent = "Em rota";
+                    estado.style.color = "";
+                }
+            }
+
+            // Restaura a aparência do caminhão.
+            const caminhao = caminhoes.find(
+                item => item.id === veiculo
+            );
+
+            if (caminhao) {
+                const elementoCaminhao = document.querySelector(caminhao.classe);
+
+                if (elementoCaminhao) {
+                    const cores = {
+                        "TRK-204": "#4b9bd3",
+                        "TRK-318": "#e99a42",
+                        "TRK-427": "#47c5b2",
+                        "TRK-509": "#42bd91"
+                    };
+
+                    elementoCaminhao.style.background = cores[veiculo];
+                    elementoCaminhao.style.border = "1px solid #ffffff50";
+                }
+            }
+
+            botaoEmergencia.disabled = false;
+            botaoEncerrar.disabled = true;
+
+            mostrarNotificacao(
+                "Simulação encerrada",
+                "A ocorrência fictícia do veículo " + veiculo + " foi encerrada."
+            );
+        }
+
+        if (botaoEmergencia) {
+            botaoEmergencia.addEventListener("click", simularEmergencia);
+        }
+
+        if (botaoEncerrar) {
+            botaoEncerrar.addEventListener("click", encerrarEmergencia);
+        }
+
+
+
+        if (selecionarCaminhao) {
+            selecionarCaminhao.addEventListener("change", () => {
+                const veiculo = selecionarCaminhao.value;
+
+                mostrarNotificacao(
+                    "Veículo selecionado",
+                    "Veículo escolhido: " + veiculo
+                );
+            });
+        }
+
+
+
+        const linksNavegacao = document.querySelectorAll(
+            ".link-nav, .link-nav-transporte"
+        );
+
+        linksNavegacao.forEach(link => {
+            link.addEventListener("click", () => {
+                linksNavegacao.forEach(item => {
+                    item.classList.remove("ativo");
+                });
+
+                link.classList.add("ativo");
+            });
+        });
+
+
+        function iniciarSistema() {
+            // Cria os gráficos.
+            criarGraficoSubmarino();
+            criarGraficoRotas();
+            criarGraficoArmazenamento();
+
+            // Posiciona os veículos no mapa.
+            posicionarCaminhoes();
+
+            // Atualiza a telemetria periodicamente.
+            setInterval(atualizarTelemetria, 5000);
+            setInterval(atualizarArmazenamento, 5000);
+
+            // Atualiza os canais de comunicação.
+            setInterval(atualizarComunicacao, 6000);
+
+            // Movimenta os caminhões.
+            setInterval(movimentarCaminhoes, 3000);
+        }
+
+        iniciarSistema();
+    </script>
+
 </body>
+
 </html>
