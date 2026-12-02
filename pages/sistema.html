@@ -1179,160 +1179,157 @@
             .tanque-visual {
                 min-height: 280px;
             }
-        }
 
-        .barra-lateral {
-            position: relative;
-            width: 100%;
-            min-width: 0;
-            height: auto;
-            padding: 16px 20px;
-        }
-
-        .empresa {
-            margin-bottom: 20px;
-        }
-
-        .monit-lateral {
-            margin-bottom: 7px;
-        }
-
-        .link-nav,
-        .link-nav-transporte {
-            display: inline-block;
-            margin: 0 5px 0 0;
-            padding: 10px;
-        }
-
-        .embaixo-lateral {
-            margin-top: 15px;
-            padding-top: 12px;
-        }
-
-        main {
-            padding: 0 20px;
-        }
-        }
-
-        @media (max-width: 620px) {
-            main {
-                padding: 0 14px;
-            }
-
-            header {
-                align-items: flex-start;
-                flex-direction: column;
-                justify-content: center;
-                padding: 15px 0;
-            }
-
-            header>div {
-                flex-wrap: wrap;
-                gap: 10px;
-            }
-
-            .tanque-visual {
-                flex-direction: column;
-                gap: 15px;
-                padding: 20px 10px;
-            }
-
-            .desenho-tanque {
-                width: 180px;
-                height: 220px;
-            }
-
-            .dados-tanque {
+            .barra-lateral {
+                position: relative;
                 width: 100%;
-                display: grid;
-                grid-template-columns: 1fr 1fr;
-                gap: 12px;
+                min-width: 0;
+                height: auto;
+                padding: 16px 20px;
             }
 
-            .rodape-tanque {
-                flex-direction: column;
-            }
-        }
-
-        .introducao,
-        .cabecalho,
-        .cabecalho-secao {
-            align-items: flex-start;
-            flex-direction: column;
-        }
-
-        .introducao h1 {
-            font-size: 22px;
-        }
-
-        .medidores,
-        .metricas {
-            grid-template-columns: 1fr 1fr;
-            gap: 9px;
-        }
-
-        .medidores article,
-        .metricas article {
-            padding: 13px;
-        }
-
-        .medidores strong,
-        .metricas strong {
-            font-size: 22px;
-        }
-
-        .painel,
-        .painel-grafico,
-        .painel-mapa,
-        .painel-frota,
-        .painel-emergencia {
-            padding: 14px;
-        }
-
-        .titulo-painel {
-            flex-direction: column;
-        }
-
-        .area-grafico {
-            height: 200px;
-        }
-
-        .mapa {
-            height: 250px;
-        }
-
-        .localizacao text {
-            font-size: 15px;
-        }
-
-        .rodape-mapa,
-        .rodape-rota,
-        footer {
-            align-items: flex-start;
-            flex-direction: column;
-        }
-
-        footer span {
-            text-align: left;
-        }
-
-        .informacao-inferior {
-            flex-direction: column;
-        }
-        }
-
-        @media (max-width: 380px) {
-
-            .medidores,
-            .metricas {
-                grid-template-columns: 1fr;
+            .empresa {
+                margin-bottom: 20px;
             }
 
-            .sinal {
-                grid-template-columns: 25px minmax(0, 1fr) 38px;
-                gap: 7px;
+            .monit-lateral {
+                margin-bottom: 7px;
             }
-        }
+
+            .link-nav,
+            .link-nav-transporte {
+                display: inline-block;
+                margin: 0 5px 0 0;
+                padding: 10px;
+            }
+
+            .embaixo-lateral {
+                margin-top: 15px;
+                padding-top: 12px;
+            }
+
+            main {
+                padding: 0 20px;
+            }
+
+            @media (max-width: 620px) {
+                main {
+                    padding: 0 14px;
+                }
+
+                header {
+                    align-items: flex-start;
+                    flex-direction: column;
+                    justify-content: center;
+                    padding: 15px 0;
+                }
+
+                header>div {
+                    flex-wrap: wrap;
+                    gap: 10px;
+                }
+
+                .tanque-visual {
+                    flex-direction: column;
+                    gap: 15px;
+                    padding: 20px 10px;
+                }
+
+                .desenho-tanque {
+                    width: 180px;
+                    height: 220px;
+                }
+
+                .dados-tanque {
+                    width: 100%;
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 12px;
+                }
+
+                .rodape-tanque {
+                    flex-direction: column;
+                }
+
+                .introducao,
+                .cabecalho,
+                .cabecalho-secao {
+                    align-items: flex-start;
+                    flex-direction: column;
+                }
+
+                .introducao h1 {
+                    font-size: 22px;
+                }
+
+                .medidores,
+                .metricas {
+                    grid-template-columns: 1fr 1fr;
+                    gap: 9px;
+                }
+
+                .medidores article,
+                .metricas article {
+                    padding: 13px;
+                }
+
+                .medidores strong,
+                .metricas strong {
+                    font-size: 22px;
+                }
+
+                .painel,
+                .painel-grafico,
+                .painel-mapa,
+                .painel-frota,
+                .painel-emergencia {
+                    padding: 14px;
+                }
+
+                .titulo-painel {
+                    flex-direction: column;
+                }
+
+                .area-grafico {
+                    height: 200px;
+                }
+
+                .mapa {
+                    height: 250px;
+                }
+
+                .localizacao text {
+                    font-size: 15px;
+                }
+
+                .rodape-mapa,
+                .rodape-rota,
+                footer {
+                    align-items: flex-start;
+                    flex-direction: column;
+                }
+
+                footer span {
+                    text-align: left;
+                }
+
+                .informacao-inferior {
+                    flex-direction: column;
+                }
+            }
+
+            @media (max-width: 380px) {
+
+                .medidores,
+                .metricas {
+                    grid-template-columns: 1fr;
+                }
+
+                .sinal {
+                    grid-template-columns: 25px minmax(0, 1fr) 38px;
+                    gap: 7px;
+                }
+            }
     </style>
 </head>
 
